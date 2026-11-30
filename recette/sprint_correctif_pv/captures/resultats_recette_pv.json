@@ -1,0 +1,281 @@
+{
+ "resultats": [
+  {
+   "id": "projection/fr B1",
+   "desc": "carte « Apport à l'investissement – Financement du bien » présente dans le Récapitulatif (les deux modes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr B2",
+   "desc": "libellé de la carte = libellé validé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr B3",
+   "desc": "carte « Apport à l'exploitation – Frais de l'opération » (libellé validé), ancien libellé absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T0",
+   "desc": "deux tableaux présents, tableau 1 AVANT tableau 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T1",
+   "desc": "tableau 1 : 6 colonnes (An.0…), VNR = valeur vénale − CRD, ENP = VNR − impôt à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T1b",
+   "desc": "impôt de revente affiché à 0 sur toutes les années (ligne visible)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T2",
+   "desc": "tableau 2 reprend l'ENP du tableau 1 (valeurs identiques, An.0 compris)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T3",
+   "desc": "apport déduit = carte du Récapitulatif de Bien & Financement, UNE seule fois (même valeur à chaque année)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T4",
+   "desc": "EPN = ENP + CAF cumulée − apport à l'investissement − capital remboursé cumulé (Sprint 33), à chaque année affichée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T5",
+   "desc": "libellés validés (tableau 1 total, CAF, apport, total tableau 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/fr T6",
+   "desc": "An.0 : valeur vénale 220 000 € affichée, plus-value latente An.0 = +20 000 € (tableau d'évolution)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en B1",
+   "desc": "carte « Apport à l'investissement – Financement du bien » présente dans le Récapitulatif (les deux modes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en B2",
+   "desc": "libellé de la carte = libellé validé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en B3",
+   "desc": "carte « Apport à l'exploitation – Frais de l'opération » (libellé validé), ancien libellé absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T0",
+   "desc": "deux tableaux présents, tableau 1 AVANT tableau 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T1",
+   "desc": "tableau 1 : 6 colonnes (An.0…), VNR = valeur vénale − CRD, ENP = VNR − impôt à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T1b",
+   "desc": "impôt de revente affiché à 0 sur toutes les années (ligne visible)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T2",
+   "desc": "tableau 2 reprend l'ENP du tableau 1 (valeurs identiques, An.0 compris)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T3",
+   "desc": "apport déduit = carte du Récapitulatif de Bien & Financement, UNE seule fois (même valeur à chaque année)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T4",
+   "desc": "EPN = ENP + CAF cumulée − apport à l'investissement − capital remboursé cumulé (Sprint 33), à chaque année affichée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T5",
+   "desc": "libellés validés (tableau 1 total, CAF, apport, total tableau 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "projection/en T6",
+   "desc": "An.0 : valeur vénale 220 000 € affichée, plus-value latente An.0 = +20 000 € (tableau d'évolution)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr B1",
+   "desc": "carte « Apport à l'investissement – Financement du bien » présente dans le Récapitulatif (les deux modes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr B2",
+   "desc": "libellé de la carte = libellé validé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T0",
+   "desc": "deux tableaux présents, tableau 1 AVANT tableau 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T1",
+   "desc": "tableau 1 : 4 colonnes (An.0…), VNR = valeur vénale − CRD, ENP = VNR − impôt à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T1b",
+   "desc": "impôt de revente affiché à 0 sur toutes les années (ligne visible)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T2",
+   "desc": "tableau 2 reprend l'ENP du tableau 1 (valeurs identiques, An.0 compris)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T3",
+   "desc": "apport déduit = carte du Récapitulatif de Bien & Financement, UNE seule fois (même valeur à chaque année)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T4",
+   "desc": "EPN = ENP + CAF cumulée − apport à l'investissement − capital remboursé cumulé (Sprint 33), à chaque année affichée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T5",
+   "desc": "libellés validés (tableau 1 total, CAF, apport, total tableau 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr T6",
+   "desc": "An.0 : valeur vénale 220 000 € affichée, plus-value latente An.0 = +20 000 € (tableau d'évolution)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en B1",
+   "desc": "carte « Apport à l'investissement – Financement du bien » présente dans le Récapitulatif (les deux modes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en B2",
+   "desc": "libellé de la carte = libellé validé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T0",
+   "desc": "deux tableaux présents, tableau 1 AVANT tableau 2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T1",
+   "desc": "tableau 1 : 4 colonnes (An.0…), VNR = valeur vénale − CRD, ENP = VNR − impôt à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T1b",
+   "desc": "impôt de revente affiché à 0 sur toutes les années (ligne visible)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T2",
+   "desc": "tableau 2 reprend l'ENP du tableau 1 (valeurs identiques, An.0 compris)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T3",
+   "desc": "apport déduit = carte du Récapitulatif de Bien & Financement, UNE seule fois (même valeur à chaque année)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T4",
+   "desc": "EPN = ENP + CAF cumulée − apport à l'investissement − capital remboursé cumulé (Sprint 33), à chaque année affichée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T5",
+   "desc": "libellés validés (tableau 1 total, CAF, apport, total tableau 2)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en T6",
+   "desc": "An.0 : valeur vénale 220 000 € affichée, plus-value latente An.0 = +20 000 € (tableau d'évolution)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M1",
+   "desc": "mobile 390 px : aucun débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M2",
+   "desc": "mobile : les deux tableaux défilent dans leur conteneur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C1",
+   "desc": "console navigateur : aucune erreur (error / pageerror) sur toutes les sessions",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "console": {
+  "projection/fr": [],
+  "projection/en": [],
+  "retro/fr": [],
+  "retro/en": [],
+  "mobile": []
+ }
+}

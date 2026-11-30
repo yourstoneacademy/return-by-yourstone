@@ -1,0 +1,14 @@
+PASS T-20 ans avec emprunt 20 ans avec emprunt : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)
+PASS T-20 ans montants élevés 20 ans montants élevés : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)
+PASS T-20 ans sans emprunt 20 ans sans emprunt : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)
+PASS T-Rétrospectif Rétrospectif : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)
+PASS T1 trois tableaux de 22 colonnes (libellé + An.0 + An.1…An.20), lignes 6 / 5 / 4
+PASS T2 ordre des lignes conservé (exploitation / investissement et FTDi / DSCR)
+PASS T3 An.0 visuellement distincte (en-tête et cellules) ; libellés fixes (sticky) ; chiffres tabulaires ; lignes alternées
+PASS T4 1920×1080 : les 22 colonnes (An.0 + An.1…An.20) des trois tableaux tiennent sans défilement horizontal
+PASS T5 pas de cellule tronquée (aucun texte masqué par débordement) dans les trois tableaux à 1920
+PASS T6 note DSCR (seuils ≥ 1.0 / 0.6 – 1.0 / < 0.6) et unités (« Montants en euros ; DSCR en multiple (x) ») présentes
+PASS T7 interprétation du DSCR (3 classes) et symboles ✓ ~ ↓ cohérents avec la valeur (tolérance d'arrondi d'affichage ±0,005 autour des seuils 1.0 et 0.6)
+
+RECETTE 30 : 11/11
+console non vide : aucune erreur ni avertissement

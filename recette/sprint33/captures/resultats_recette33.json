@@ -1,0 +1,633 @@
+{
+ "resultats": [
+  {
+   "id": "proj/fr/valorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/valorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/fr/devalorisation D1",
+   "desc": "dévalorisation : plus-values annuelles An.1+ négatives affichées avec le signe − et totaux conservés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/valorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "proj/en/devalorisation D1",
+   "desc": "dévalorisation : plus-values annuelles An.1+ négatives affichées avec le signe − et totaux conservés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/valorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/fr/devalorisation D1",
+   "desc": "dévalorisation : plus-values annuelles An.1+ négatives affichées avec le signe − et totaux conservés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/valorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation L1",
+   "desc": "libellé « cumulée » (FR/EN) et ligne « annuelle » présents dans le premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation L2",
+   "desc": "An.0 : plus-value annuelle = plus-value cumulée (valeur vénale d'acquisition − prix d'achat)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation L3",
+   "desc": "An.n : plus-value annuelle = valeur vénale An.n − An.(n−1) (valeurs affichées du tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation L4",
+   "desc": "plus-value cumulée = somme des plus-values annuelles depuis An.0, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation A1",
+   "desc": "bloc annuel présent (exploitation, revalorisation, total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation A2",
+   "desc": "revalorisation du tableau 2 = plus-value latente annuelle du premier tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation A3",
+   "desc": "enrichissement annuel total = exploitation + revalorisation, à chaque année (valeurs positives, négatives ou nulles)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation A4",
+   "desc": "exploitation annuelle = variation de la CAF cumulée affichée (An.n) ; An.0 = CAF cumulée An.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation C1",
+   "desc": "capital remboursé cumulé affiché = CRD An.0 − CRD An.n (tableau 1)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation C2",
+   "desc": "EPN = ENP + CAF cumulée − apport − capital remboursé cumulé, à chaque année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation C3",
+   "desc": "le remboursement du capital n'est PAS un enrichissement : variation de l'EPN d'une année à l'autre = enrichissement annuel total (écart = 0), le capital remboursé n'y entre pas",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation N1",
+   "desc": "note explicative sur le capital emprunté présente (FR/EN)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "retro/en/devalorisation D1",
+   "desc": "dévalorisation : plus-values annuelles An.1+ négatives affichées avec le signe − et totaux conservés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M1",
+   "desc": "mobile 390 px : aucun débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M2",
+   "desc": "mobile : tableaux dans un conteneur à défilement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1",
+   "desc": "console navigateur : aucune erreur (error / pageerror) sur toutes les sessions",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "console": {
+  "proj/fr/valorisation": [],
+  "proj/fr/devalorisation": [],
+  "proj/en/valorisation": [],
+  "proj/en/devalorisation": [],
+  "retro/fr/valorisation": [],
+  "retro/fr/devalorisation": [],
+  "retro/en/valorisation": [],
+  "retro/en/devalorisation": [],
+  "mobile": []
+ }
+}

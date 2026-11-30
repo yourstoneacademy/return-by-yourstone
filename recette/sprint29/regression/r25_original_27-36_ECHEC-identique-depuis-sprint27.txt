@@ -1,0 +1,38 @@
+PASS H1 Le champ « Charges en % des loyers (ancien modèle — IGNORÉ) » a disparu (aucun libellé résiduel) 
+PASS H2 Champ « Revalorisation annuelle des charges » présent, distinct de « Revalorisation annuelle du loyer » 
+PASS H3 Le taux des charges est dans « Charges d'exploitation », le taux du loyer reste dans Revenus locatifs 
+PASS H4 Valeur saisie conservée : 2 %/an, unité %/an 
+FAIL H5 Performance : charges d'exploitation An.1..An.4 = 4 600 ; 4 692 ; 4 786 ; 4 882 (formule composée à 2 %) 
+FAIL H6 Performance : produits An.2 = 11 742 (loyer revalorisé à 3 %, indépendamment des charges) — IndexError: list index out of range
+FAIL H7 Loyer à 0 % : produits constants (11 400) ; charges inchangées (4 692 en An.2) — taux indépendants — IndexError: list index out of range
+FAIL H8 Charges à 0 % : charges constantes (4 600) ; produits inchangés (11 742 en An.2) — IndexError: list index out of range
+PASS H9 Persistance : revalorisation_charges = "0" stocké (zéro explicite) 
+FAIL H10 Rechargement : le champ vaut toujours 0 et les charges restent constantes — IndexError: list index out of range
+FAIL H11 Décimale « 1,5 » : charges An.2 = 4 600 × 1,015 = 4 669 — IndexError: list index out of range
+FAIL H12 Étude antérieure (taux absent) : champ vide ; charges An.2 = postes × 1,03 (taux du loyer) + travaux constants = 4 720 — IndexError: list index out of range
+PASS H13 Nouvelle simulation (sans hypothèses enregistrées) : revalorisation des charges = 0 % 
+FAIL A1 Performance : ADI An.1 = 360 (120 000 × 0,30 %) puis décroissante avec le CRD (347 ; 333 ; …) — IndexError: list index out of range
+PASS A2 Flux : annuité totale (capital + intérêts + ADI) An.2 < An.1 de la baisse de l'ADI (≈ 13 €) 
+PASS A3 Formulaire Bien : « Coût total assurance incluse » = intérêts + ADI cumulée sur le CRD (et non capital initial × durée) 
+PASS A4 Info-bulle du taux ADI : « capital restant dû » 
+FAIL A5 Prêt de 10 ans, projection de 14 ans : ADI non nulle pendant 10 ans, puis nulle (prêt terminé) 
+PASS C1 Apport affiché dans Bien et Financement = 31 000 € (coût 150 000 + frais bancaires 1 000 − emprunts 120 000) 
+PASS C2 Flux : CAF An.0 = − apport = −31 000 € 
+PASS C3 Flux : CAF cumulée An.0 = −31 000 € ; An.1 = −31 000 + CAF An.1 
+PASS P1-fr1365 Graphique (fr, 1365px) : « Point mort atteint après 89 mois d'exploitation » 
+PASS P2-fr1365 Aucune année décimale (plus de « Payback ≈ 2021.4 ») 
+PASS P3-fr1365 Estimation documentée à l'écran (répartition uniforme, arrondi supérieur) 
+PASS P4-fr1365 Aucun débordement horizontal ; bloc point mort entièrement visible 
+PASS P1-fr390 Graphique (fr, 390px) : « Point mort atteint après 89 mois d'exploitation » 
+PASS P2-fr390 Aucune année décimale (plus de « Payback ≈ 2021.4 ») 
+PASS P3-fr390 Estimation documentée à l'écran (répartition uniforme, arrondi supérieur) 
+PASS P4-fr390 Aucun débordement horizontal ; bloc point mort entièrement visible 
+PASS P1-en1365 Graphique (en, 1365px) : « Break-even reached after 89 months of operation » 
+PASS P2-en1365 Aucune année décimale (plus de « Payback ≈ 2021.4 ») 
+PASS P3-en1365 Estimation documentée à l'écran (répartition uniforme, arrondi supérieur) 
+PASS P4-en1365 Aucun débordement horizontal ; bloc point mort entièrement visible 
+PASS P5 Point mort jamais atteint : « Point mort non atteint sur la période simulée » 
+PASS P6 Apport nul (emprunts ≥ coût + frais) : « Déjà atteint au début de la période », sans durée artificielle 
+PASS R1 Rétrospectif : aucun bloc « point mort en mois » (périmètre : Mode Simulation uniquement) 
+console erreurs: 0 avertissements: 0
+[apres] 27/36

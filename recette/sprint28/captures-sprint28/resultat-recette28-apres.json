@@ -1,0 +1,354 @@
+{
+ "pass": 58,
+ "total": 58,
+ "resultats": [
+  {
+   "id": "A1",
+   "desc": "sélecteur « Année analysée » présent, relié à son libellé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A2",
+   "desc": "An.1 sélectionnée par défaut",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3",
+   "desc": "20 options An.1…An.20, An.0 absente, libellé « 2024 — An.1 »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3b",
+   "desc": "période du bandeau = TOUTE la simulation (« 20 ans d'exploitation · Période 2024–2043 »), indépendante de l'année analysée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A4",
+   "desc": "KPI An.1 : période « Année 2024 (An.1) » sur EBE / RN / CAF et « An.1 » sur la CAF cumulée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A5",
+   "desc": "An.1 : aucune variation affichée (EBE, RN, CAF) ni sur la CAF cumulée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A6",
+   "desc": "An.7 : les quatre KPI changent et portent « An.7 »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A7",
+   "desc": "An.7 : variation EBE/RN/CAF « vs année précédente (2029) », aucune sur la CAF cumulée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A8",
+   "desc": "An.1 et An.7 : valeurs des KPI = valeurs du tableau (mêmes résultats du moteur), 4 indicateurs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A9",
+   "desc": "An.20 (dernière année) : valeurs = tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A10",
+   "desc": "sparklines cohérentes : An.1 → seulement la CAF cumulée (An.0 + An.1) ; An.5 → les quatre",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A11",
+   "desc": "graphique principal : bande et pastille « An.7 · 2030 », période complète conservée (20 points d'axe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A12",
+   "desc": "axe X : 2024 et 2043 présents (toute la période), année analysée 2030 étiquetée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A13",
+   "desc": "bande de sélection déplacée avec la sélection (An.7 ≠ An.12)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1",
+   "desc": "graphique CAF cumulée / payback présent dans la Synthèse, titre exact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2",
+   "desc": "payback : résumé « Point mort atteint après N mois » + explication d'estimation + repère sur le graphique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3",
+   "desc": "alternatives textuelles : role=img + aria-label sur les deux graphiques",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4",
+   "desc": "aria-label du graphique principal cite l'année analysée (2030)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5",
+   "desc": "onglet Graphiques : mêmes résumé de payback et même rendu (chart-payback) que la Synthèse",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6",
+   "desc": "onglet Graphiques : les autres graphiques restent en rendu historique (ChartLine, viewBox 680)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Z1",
+   "desc": "aucune erreur ni avertissement console (Synthèse + Graphiques)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C1",
+   "desc": "1920×1080, sidebar déployée : label + An.0 + An.1…An.20 + Δ YoY (23 colonnes) SANS défilement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C2",
+   "desc": "en-têtes : An.0 puis An.1…An.20 puis Δ YOY, dans l'ordre",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C3",
+   "desc": "aucune cellule tronquée (contenu ≤ largeur de cellule)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "desc": "aucune ligne supprimée : 19 lignes dans le tableau 1 (comme au Sprint 27), 6 lignes dans le tableau 2 ; les deux tableaux présents",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "desc": "unité explicite au-dessus du tableau (« Montants en euros ») ; montants sans symbole dans les cellules, chiffres identiques",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C6",
+   "desc": "tableau 2 sans débordement à 1920 (19 colonnes d'années)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7-1365",
+   "desc": "1365 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C8-1365",
+   "desc": "1365 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7-1024",
+   "desc": "1024 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C8-1024",
+   "desc": "1024 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7-390",
+   "desc": "390 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C8-390",
+   "desc": "390 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7-320",
+   "desc": "320 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Z2",
+   "desc": "aucune erreur console (Détail comptable, 5 résolutions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1920",
+   "desc": "Synthèse 1920 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1365",
+   "desc": "Synthèse 1365 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1024",
+   "desc": "Synthèse 1024 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-390",
+   "desc": "Synthèse 390 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-320",
+   "desc": "Synthèse 320 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Z3",
+   "desc": "aucune erreur console (Synthèse, 5 résolutions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1",
+   "desc": "deux Tab depuis la bascule de vue (Synthèse → Détail comptable → sélecteur) atteignent le sélecteur d'année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2",
+   "desc": "focus visible (outline calculée) sur le sélecteur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K3",
+   "desc": "ArrowDown au clavier change l'année (An.2) et met à jour les KPI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K4",
+   "desc": "aucun élément interactif imbriqué dans les cartes KPI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K5",
+   "desc": "bascule Synthèse/Détail : aria-pressed conservé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "RT1",
+   "desc": "Rétrospectif : badge, sélecteur An.1 par défaut, 3 options, An.0 absente",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "RT2",
+   "desc": "Rétrospectif : la sélection met à jour les KPI ; CAF cumulée sans variation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "RT3",
+   "desc": "Rétrospectif : valeurs An.3 = tableau (EBE, RN, CAF, CAF cumulée)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "RT4",
+   "desc": "Rétrospectif : graphique payback présent, sans résumé textuel (comportement historique), aide de convention conservée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Z4",
+   "desc": "aucune erreur console (Rétrospectif)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U1",
+   "desc": "1 année : sélecteur avec une seule option (An.1), KPI affichés, graphique principal remplacé par le message discret",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U2",
+   "desc": "2 années : An.2 → variation vs 2024, courbe et payback présents",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U3",
+   "desc": "payback non atteint : message « non atteint sur la période simulée », aucun repère de point mort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "EN1",
+   "desc": "EN : libellé « Analysed year », options « 2024 — An.1 », KPI et aide en anglais",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "EN2",
+   "desc": "EN : titres des deux graphiques et alt anglais (« Analysed year »)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "EN3",
+   "desc": "EN : unité du tableau « Amounts in euros. »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Z5",
+   "desc": "aucune erreur console (EN)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

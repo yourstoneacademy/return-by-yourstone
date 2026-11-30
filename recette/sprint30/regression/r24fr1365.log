@@ -1,0 +1,36 @@
+== Sprint 24 — fr @ 1365px ==
+  PASS [K01] état initial : aucune année sélectionnée, ‹ désactivé et › activé
+  PASS [K02] état initial : le bouton › sélectionne la PREMIÈRE année (An.1), sans la sauter
+  PASS [K03] état initial : la flèche → sélectionne la première année
+  PASS [K04] état initial / An.1 : la flèche ← n'a aucun effet (borne basse)
+  PASS [K05] les info-bulles annoncent (←) et (→)
+  PASS [K06] → (focus hors saisie) : année suivante sélectionnée, une seule à la fois
+  PASS [K07] → sur la dernière année : aucune navigation hors limites ; › désactivé
+  PASS [K08] ← : année précédente ; sur la première année : aucune navigation hors limites ; ‹ désactivé
+  PASS [K09] focus dans un champ de saisie : ← → déplacent le curseur et ne changent PAS d'année ; valeur intacte
+  PASS [K10] Ctrl/Alt/Meta/Maj + flèche : aucune navigation annuelle
+  PASS [K11] autre onglet (Performance) : ← → n'ont aucun effet sur la sélection d'année
+  PASS [K12] un seul écouteur clavier supplémentaire est actif dans Comptabilité (aucun hors Comptabilité)
+  PASS [K13] aucune fuite d'écouteurs après 6 allers-retours d'onglets
+  PASS [K14] après les allers-retours : une pression = exactement un pas (pas de double déclenchement)
+  PASS [K15] dialogue ouvert (export PDF) : → n'a aucun effet sur la sélection d'année
+  PASS [K16] boutons ‹ › (souris) : comportement existant conservé
+  PASS [K17] clic souris sur une pastille d'année : sélection conservée
+  PASS [K18] ‹ › ont un nom accessible « Année précédente » / « Année suivante » (et non le seul glyphe)
+  PASS [K19] info-bulles dans la langue de l'interface, avec la mention (←) (→)
+  PASS [K20] Tab atteint chaque pastille d'année (bouton natif) : 3 attendues
+  PASS [K21] pastille focalisée : Entrée puis Espace sélectionnent l'année
+  PASS [K22] la pastille de l'année active expose aria-current
+  PASS [K23] boutons ✕ : nom accessible précisant l'année supprimée (et non le seul glyphe ✕)
+  PASS [K24] la confirmation de suppression est exposée comme alertdialog nommé (précédent : bascule de modèle)
+  PASS [K32] confirmation de suppression VISIBLE : Supprimer et Annuler ne sont ni rognés ni recouverts, et sont dans l'écran
+  PASS [K31] confirmation de suppression : libellés visibles dans la langue de l'interface
+  PASS [K25] confirmation ouverte : ← → n'ont aucun effet
+  PASS [K26] Annuler : le focus est restitué au bouton ✕ déclencheur (pas perdu sur <body>)
+  PASS [K27] suppression confirmée : une année en moins
+  PASS [K28] suppression confirmée : le focus reste sur un contrôle de la page (pas perdu sur <body>)
+  PASS [K33] défilement de la page : la confirmation se ferme (comportement introduit par la correction de visibilité)
+  PASS [K30] aucune erreur console hors avertissement React préexistant
+
+RÉSULTAT : 32/32 contrôles PASS ; 0 FAIL
+exit 0

@@ -1,0 +1,61 @@
+PASS A1 sélecteur « Année analysée » présent, relié à son libellé
+PASS A2 An.1 sélectionnée par défaut
+PASS A3 20 options An.1…An.20, An.0 absente, libellé « 2024 — An.1 »
+PASS A3b période du bandeau = TOUTE la simulation (« 20 ans d'exploitation · Période 2024–2043 »), indépendante de l'année analysée
+PASS A4 KPI An.1 : période « Année 2024 (An.1) » sur EBE / RN / CAF et « An.1 » sur la CAF cumulée
+PASS A5 An.1 : aucune variation affichée (EBE, RN, CAF) ni sur la CAF cumulée
+PASS A6 An.7 : les quatre KPI changent et portent « An.7 »
+PASS A7 An.7 : variation EBE/RN/CAF « vs année précédente (2029) », aucune sur la CAF cumulée
+PASS A8 An.1 et An.7 : valeurs des KPI = valeurs du tableau (mêmes résultats du moteur), 4 indicateurs
+PASS A9 An.20 (dernière année) : valeurs = tableau
+PASS A10 sparklines cohérentes : An.1 → seulement la CAF cumulée (An.0 + An.1) ; An.5 → les quatre
+PASS A11 graphique principal : bande et pastille « An.7 · 2030 », période complète conservée (20 points d'axe)
+PASS A12 axe X : 2024 et 2043 présents (toute la période), année analysée 2030 étiquetée
+PASS A13 bande de sélection déplacée avec la sélection (An.7 ≠ An.12)
+PASS B1 graphique CAF cumulée / payback présent dans la Synthèse, titre exact
+PASS B2 payback : résumé « Point mort atteint après N mois » + explication d'estimation + repère sur le graphique
+PASS B3 alternatives textuelles : role=img + aria-label sur les deux graphiques
+PASS B4 aria-label du graphique principal cite l'année analysée (2030)
+PASS B5 onglet Graphiques : mêmes résumé de payback et même rendu (chart-payback) que la Synthèse
+PASS B6 onglet Graphiques : les autres graphiques restent en rendu historique (ChartLine, viewBox 680)
+PASS Z1 aucune erreur ni avertissement console (Synthèse + Graphiques)
+PASS C1 1920×1080, sidebar déployée : label + An.0 + An.1…An.20 + Δ YoY (23 colonnes) SANS défilement horizontal
+PASS C2 en-têtes : An.0 puis An.1…An.20 puis Δ YOY, dans l'ordre
+PASS C3 aucune cellule tronquée (contenu ≤ largeur de cellule)
+PASS C4 aucune ligne supprimée : 19 lignes dans le tableau 1 (comme au Sprint 27), 6 lignes dans le tableau 2 ; les deux tableaux présents
+PASS C5 unité explicite au-dessus du tableau (« Montants en euros ») ; montants sans symbole dans les cellules, chiffres identiques
+PASS C6 tableau 2 sans débordement à 1920 (19 colonnes d'années)
+PASS C7-1365 1365 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal
+PASS C8-1365 1365 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)
+PASS C7-1024 1024 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal
+PASS C8-1024 1024 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)
+PASS C7-390 390 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal
+PASS C8-390 390 px : colonne des libellés fixe pendant le défilement (« Produits d'exploit » reste au bord gauche)
+PASS C7-320 320 px : défilement horizontal du tableau fonctionnel (overflow-x auto) et page sans débordement horizontal
+PASS Z2 aucune erreur console (Détail comptable, 5 résolutions)
+PASS R-1920 Synthèse 1920 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px
+PASS R-1365 Synthèse 1365 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px
+PASS R-1024 Synthèse 1024 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px
+PASS R-390 Synthèse 390 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px
+PASS R-320 Synthèse 320 px : pas de débordement de page, cartes KPI dans la fenêtre, 2 graphiques contenus dans leur carte et occupant toute sa largeur utile (≥ 180 px), sélecteur ≥ 40 px
+PASS Z3 aucune erreur console (Synthèse, 5 résolutions)
+PASS K1 deux Tab depuis la bascule de vue (Synthèse → Détail comptable → sélecteur) atteignent le sélecteur d'année
+PASS K2 focus visible (outline calculée) sur le sélecteur
+PASS K3 ArrowDown au clavier change l'année (An.2) et met à jour les KPI
+PASS K4 aucun élément interactif imbriqué dans les cartes KPI
+PASS K5 bascule Synthèse/Détail : aria-pressed conservé
+PASS RT1 Rétrospectif : badge, sélecteur An.1 par défaut, 3 options, An.0 absente
+PASS RT2 Rétrospectif : la sélection met à jour les KPI ; CAF cumulée sans variation
+PASS RT3 Rétrospectif : valeurs An.3 = tableau (EBE, RN, CAF, CAF cumulée)
+PASS RT4 Rétrospectif : graphique payback présent, sans résumé textuel (comportement historique), aide de convention conservée
+PASS Z4 aucune erreur console (Rétrospectif)
+PASS U1 1 année : sélecteur avec une seule option (An.1), KPI affichés, graphique principal remplacé par le message discret
+PASS U2 2 années : An.2 → variation vs 2024, courbe et payback présents
+PASS U3 payback non atteint : message « non atteint sur la période simulée », aucun repère de point mort
+PASS EN1 EN : libellé « Analysed year », options « 2024 — An.1 », KPI et aide en anglais
+PASS EN2 EN : titres des deux graphiques et alt anglais (« Analysed year »)
+PASS EN3 EN : unité du tableau « Amounts in euros. »
+PASS Z5 aucune erreur console (EN)
+
+[apres] 58/58
+exit 0

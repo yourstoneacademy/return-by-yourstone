@@ -1,0 +1,25 @@
+PASS R-1920-syn 1920px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (4 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px
+PASS R-1920-det 1920px Détail : aucun défilement horizontal nécessaire (toutes les périodes visibles), page sans débordement
+PASS R-1365-syn 1365px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (4 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px
+PASS R-1365-det 1365px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)
+PASS R-1365-sticky 1365px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 275])
+PASS R-1024-syn 1024px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (2 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px
+PASS R-1024-det 1024px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)
+PASS R-1024-sticky 1024px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])
+PASS R-390-syn 390px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (1 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px
+PASS R-390-det 390px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)
+PASS R-390-sticky 390px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])
+PASS R-390-lab 390px : colonne des libellés réduite (≈ 112 px, jamais plus de 130 px) pour laisser la place aux données
+PASS R-320-syn 320px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (1 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px
+PASS R-320-det 320px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)
+PASS R-320-sticky 320px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])
+PASS R-320-lab 320px : colonne des libellés réduite (≈ 112 px, jamais plus de 130 px) pour laisser la place aux données
+PASS K1 clavier : Tab depuis « Synthèse » → « Détail comptable » avec indicateur de focus visible
+PASS K2 clavier : Entrée active le Détail comptable (aria-pressed=true)
+PASS K3 clavier : flèche bas sur le sélecteur d'année → An.2 ; les 4 KPI suivent
+PASS K4 aucun contrôle interactif sans nom accessible (boutons de vue, sélecteur, « Voir le détail »)
+PASS K5 graphiques : role=img + aria-label + <title> non vides ; contrôles de vue : aria-pressed
+PASS K6 contraste des textes des cartes KPI ≥ 3:1 (grandes valeurs) — aucun texte sous ce seuil
+
+RECETTE 30 : 22/22
+console non vide : aucune erreur ni avertissement

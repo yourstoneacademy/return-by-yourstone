@@ -1,0 +1,31 @@
+NON-RÉGRESSION — SPRINT 29 (code final ; Chromium headless ; Sprint 28 pris comme référence « avant »)
+Serveurs : Sprint 29 sur le port 5173, Sprint 28 (archive d'entrée, inchangée) sur le port 5190 pour les comparaisons.
+
+Résultats (fichiers de ce dossier) :
+- r28   : recette Sprint 28 (Performance : année analysée, graphiques, tableaux 20 ans) ......... 58/58
+- r26   : recette Sprint 26 (sidebar) FR ........................................................ 110/110 ; EN : 12/12
+- r25   : recette Sprint 25 — COPIE ADAPTÉE du Sprint 27 (recette25_s27.py) ........................ 36/36
+          La recette 25 ORIGINALE donne 27/36 : elle lit l'ancien tableau de Performance (écart identique depuis le Sprint 27, non lié).
+- r21   : recette Sprint 21 (responsive, en-tête, PDF existant) .................................... 102/102
+- r22s26: recette Sprint 22, copie adaptée Sprint 26, 5 largeurs (320/360/390/768/1365), FR et EN ... 178/178
+- r24   : recette Sprint 24 (clavier, années). Dernières exécutions sur le code Sprint 29 : FR 1365 = 32/32 (3 exécutions sur 3 lors de la
+          comparaison), EN 1365 = 32/32 (2 sur 2), FR 390 = 33/33 (2 sur 2 ; log conservé : r24_fr_390_..._33-33).
+          Les contrôles K16 et K17 sont INTERMITTENTS (attentes fixes) : la première série d'exécutions a donné FR 1365 = 30/32 (K16, K17),
+          EN 1365 = 31/32 (K16), FR 390 = 32/33 (K17) ; le code Sprint 28 NON MODIFIÉ, rejoué dans le même environnement, échoue aussi sur K16
+          (FR 1365 : 31/32, 1 exécution sur 3 avec échec ; log « SPRINT28-REFERENCE »). Déjà documenté dans CONTINUATION_IA.md §6. Non lié au Sprint 29
+          (ces contrôles portent sur la bande des années de Comptabilité, où le bouton d'export n'existe pas).
+          Seuls les logs listés ici sont conservés ; les exécutions de comparaison intermédiaires n'ont été relevées qu'à la console.
+- r20   : recette Sprint 20 (propagation « Calcul impossible »), comparée à la livraison Sprint 28 ......... 45/51
+          Les 6 échecs sont les 6 contrôles R8 « texte identique à la référence » des vues de résultats : ÉCART VOULU, la seule différence de
+          texte est le libellé du nouveau bouton (preuve : diff_textes_hors_bouton.py → les 6 vues sont identiques une fois « Exporter HTML » retiré).
+          La même recette rejouée sur le Sprint 28 contre lui-même donne 51/51 (fichier « reference-sprint28-sur-lui-meme »).
+- r27   : recette Sprint 27 ..................................................................... 46/55 sur le Sprint 29 ET sur le Sprint 28
+          Mêmes 9 écarts (S4, S5, S6, S8, D3, Y2, R2, R3, L1) : ils décrivent l'ancien comportement « dernière année / sparkline 13 points »,
+          volontairement remplacé au Sprint 28 (déjà documenté dans RAPPORT_SPRINT_28.md).
+
+Portabilité des anciennes recettes (préexistant) : recette25 et recette27 appellent des scripts Node par des CHEMINS ABSOLUS d'une session précédente
+(/home/claude/work/recette25, /home/claude/work/recette27, /home/claude/work/w25|w27/return-app-complet). Pour les rejouer, créer ces chemins
+(liens symboliques vers recette/sprint25/recette25, recette/sprint27/recette27 et vers le projet).
+Ces recettes ont été rejouées depuis une COPIE de travail du dossier recette/ : aucun fichier de preuves des sprints précédents n'a été modifié.
+Piège d'environnement : deux serveurs Vite lancés dans des dossiers partageant le même node_modules/.vite se perturbent mutuellement
+(« Invalid hook call ») ; donner à chaque serveur son cacheDir ou ne lancer qu'un serveur par projet.

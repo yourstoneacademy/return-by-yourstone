@@ -1,0 +1,6 @@
+Performance              identique hors « Exporter HTML » : True  (écart brut = 13 caractères)
+Flux de trésorerie       identique hors « Exporter HTML » : True  (écart brut = 13 caractères)
+Plus-value               identique hors « Exporter HTML » : True  (écart brut = 13 caractères)
+Indicateurs financiers   identique hors « Exporter HTML » : True  (écart brut = 13 caractères)
+Graphiques               identique hors « Exporter HTML » : True  (écart brut = 13 caractères)
+Synthèse IA              identique hors « Exporter HTML » : True  (écart brut = 13 caractères)

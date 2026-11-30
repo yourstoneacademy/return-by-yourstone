@@ -1,0 +1,7 @@
+PASS N-perf-Proje onglet Performance (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-perf-Rétro onglet Performance (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-plusvalue-Proje onglet Plus-value (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-plusvalue-Rétro onglet Plus-value (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+
+RECETTE 30 : 4/4
+console non vide : aucune erreur ni avertissement

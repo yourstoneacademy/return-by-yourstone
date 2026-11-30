@@ -1,0 +1,756 @@
+{
+ "ok": 125,
+ "total": 125,
+ "resultats": [
+  {
+   "id": "A1",
+   "desc": "bouton « Exporter HTML » présent sur Performance, libellé visible + icône",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A2",
+   "desc": "bouton absent des onglets de saisie / glossaire / feedback (au moins 3 vérifiés)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-perf",
+   "desc": "Performance : téléchargement d'un .html nommé return-ancien-t2-performance-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-flux",
+   "desc": "Flux de trésorerie : téléchargement d'un .html nommé return-ancien-t2-flux-de-tresorerie-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-plusvalue",
+   "desc": "Plus-value : téléchargement d'un .html nommé return-ancien-t2-plus-value-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-indicateurs",
+   "desc": "Indicateurs financiers : téléchargement d'un .html nommé return-ancien-t2-indicateurs-financiers-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-graphiques",
+   "desc": "Graphiques : téléchargement d'un .html nommé return-ancien-t2-graphiques-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A3-synthese",
+   "desc": "Synthèse IA : téléchargement d'un .html nommé return-ancien-t2-synthese-ia-AAAA-MM-JJ.html",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A4",
+   "desc": "l'hôte hors écran est démonté après chaque export ; aucune erreur ni avertissement console dans l'application",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-perf",
+   "desc": "Performance : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-perf",
+   "desc": "Performance : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-perf",
+   "desc": "Performance : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-perf",
+   "desc": "Performance : graphiques SVG intégrés = ceux de l'écran (2) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-perf",
+   "desc": "Performance : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-perf",
+   "desc": "Performance : tous les textes de l'écran (97) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-perf",
+   "desc": "Performance : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-flux",
+   "desc": "Flux de trésorerie : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-flux",
+   "desc": "Flux de trésorerie : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-flux",
+   "desc": "Flux de trésorerie : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-flux",
+   "desc": "Flux de trésorerie : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-flux",
+   "desc": "Flux de trésorerie : 3 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-flux",
+   "desc": "Flux de trésorerie : tous les textes de l'écran (39) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-flux",
+   "desc": "Flux de trésorerie : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-plusvalue",
+   "desc": "Plus-value : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-plusvalue",
+   "desc": "Plus-value : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-plusvalue",
+   "desc": "Plus-value : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-plusvalue",
+   "desc": "Plus-value : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-plusvalue",
+   "desc": "Plus-value : 2 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-plusvalue",
+   "desc": "Plus-value : tous les textes de l'écran (40) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-plusvalue",
+   "desc": "Plus-value : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-indicateurs",
+   "desc": "Indicateurs financiers : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-indicateurs",
+   "desc": "Indicateurs financiers : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-indicateurs",
+   "desc": "Indicateurs financiers : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-indicateurs",
+   "desc": "Indicateurs financiers : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-indicateurs",
+   "desc": "Indicateurs financiers : 2 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-indicateurs",
+   "desc": "Indicateurs financiers : tous les textes de l'écran (85) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-indicateurs",
+   "desc": "Indicateurs financiers : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-graphiques",
+   "desc": "Graphiques : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-graphiques",
+   "desc": "Graphiques : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-graphiques",
+   "desc": "Graphiques : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-graphiques",
+   "desc": "Graphiques : graphiques SVG intégrés = ceux de l'écran (1) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-graphiques",
+   "desc": "Graphiques : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-graphiques",
+   "desc": "Graphiques : tous les textes de l'écran (285) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-graphiques",
+   "desc": "Graphiques : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B1-synthese",
+   "desc": "Synthèse IA : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B2-synthese",
+   "desc": "Synthèse IA : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B3-synthese",
+   "desc": "Synthèse IA : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B4-synthese",
+   "desc": "Synthèse IA : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B5-synthese",
+   "desc": "Synthèse IA : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B6-synthese",
+   "desc": "Synthèse IA : tous les textes de l'écran (15) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B7-synthese",
+   "desc": "Synthèse IA : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B8",
+   "desc": "Performance (défaut) : vue Synthèse et année analysée An.1 restituées en texte statique, sans liste déroulante ni boutons de vue",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B9",
+   "desc": "sous-titre du document = vue exportée (« Synthèse »)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C1",
+   "desc": "année 7 choisie : l'extrait indique « Année analysée 2030 — An.7 » (texte) et les KPI portent « Année 2030 (An.7) » ; pas d'autre année proposée",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C2",
+   "desc": "KPI de l'année 7 : chaque montant de l'écran figure dans l'extrait, dans le même ordre",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C3",
+   "desc": "la sélection de l'écran n'est PAS modifiée par l'export (année 7 conservée, mêmes KPI)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "desc": "Détail comptable : 2 tableaux (23 colonnes, 20 ans + An.0 + Δ YoY) repris à l'identique — aucune colonne supprimée, groupes de 8 max, libellés répétés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "desc": "Détail comptable : sous-titre « Détail comptable », 20 années An.1…An.20 et An.0 distingué, aucune liste ni bouton de vue (comparaison insensible à la casse : innerText applique text-transform: uppercase des en-têtes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C6",
+   "desc": "Détail comptable : chaque groupe ≤ 8 colonnes de données + libellés (lisibilité à l'impression)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7",
+   "desc": "Détail comptable : tous les textes de l'écran présents dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C8",
+   "desc": "après export du Détail : vue Détail et année 7 inchangées à l'écran",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D1",
+   "desc": "Rétrospectif : bouton présent ; export Performance téléchargé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D2",
+   "desc": "Rétrospectif : mode « Rétrospectif » dans l'en-tête ; document autonome",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D3-flux",
+   "desc": "Rétrospectif · Flux de trésorerie : tableaux et textes de l'écran retrouvés dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D3-plusvalue",
+   "desc": "Rétrospectif · Plus-value : tableaux et textes de l'écran retrouvés dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D3-indicateurs",
+   "desc": "Rétrospectif · Indicateurs financiers : tableaux et textes de l'écran retrouvés dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D3-graphiques",
+   "desc": "Rétrospectif · Graphiques : tableaux et textes de l'écran retrouvés dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D4",
+   "desc": "Rétrospectif incomplet : le bandeau de complétude (texte intégral) figure dans l'extrait ; son bouton d'action est retiré ; un seul bandeau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D5",
+   "desc": "Projection, charges incomplètes : le bandeau d'avertissement est conservé (contenu), sans bouton d'action, une seule fois",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E1",
+   "desc": "calcul bloqué : bouton présent mais DÉSACTIVÉ, explication visible et reliée (aria-describedby), aucun téléchargement au clic",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E2",
+   "desc": "calcul bloqué : aucun fichier produit, aucun hôte hors écran monté",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E3",
+   "desc": "calcul bloqué : le bouton PDF existant reste indisponible comme avant (« PDF ⛔ »)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E4",
+   "desc": "aucune année d'exploitation (résultats non exploitables) : bouton désactivé avec explication « Aucun résultat exploitable »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F1",
+   "desc": "synthèse non générée : extrait des indicateurs + mention « n'a pas été généré » ; boutons « Générer / Régénérer » absents ; 0 appel API",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F2",
+   "desc": "synthèse générée : texte (2 intertitres + paragraphes) et note conservés dans l'extrait",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F3",
+   "desc": "synthèse générée : l'export n'a déclenché AUCUN nouvel appel API (1 appel = la génération faite avant)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "F4",
+   "desc": "synthèse générée : sans bouton « Régénérer » ; la synthèse reste affichée à l'écran après l'export",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G1",
+   "desc": "nom de bien / adresse piégés : aucun HTML ni script injecté, aucune exécution (window.__pwn indéfini), valeurs affichées littéralement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G2",
+   "desc": "nom de fichier d'un bien piégé : caractères interdits supprimés",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H1",
+   "desc": "anglais : bouton « Export HTML »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H2",
+   "desc": "anglais : six extraits en lang=en, libellés, bouton d'impression et pied de page en anglais, mode « Projection »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H3",
+   "desc": "anglais : Synthèse IA non générée — mention en anglais",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H4",
+   "desc": "anglais : noms de fichiers basés sur le libellé anglais de l'onglet",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-perf",
+   "desc": "Performance : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-flux",
+   "desc": "Flux de trésorerie : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-plusvalue",
+   "desc": "Plus-value : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-indicateurs",
+   "desc": "Indicateurs financiers : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-graphiques",
+   "desc": "Graphiques : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I1-synthese",
+   "desc": "Synthèse IA : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I2",
+   "desc": "Détail comptable : extrait 390 px ≡ extrait 1920 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J1-1920",
+   "desc": "1920×1080 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J2-1920",
+   "desc": "1920×1080 : le téléchargement aboutit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J1-1365",
+   "desc": "1365×900 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J2-1365",
+   "desc": "1365×900 : le téléchargement aboutit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J1-1024",
+   "desc": "1024×768 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J2-1024",
+   "desc": "1024×768 : le téléchargement aboutit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J1-390",
+   "desc": "390×844 : bouton visible dans la fenêtre, hauteur 44 px (≥ 44 px tactile), pas de débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J2-390",
+   "desc": "390×844 : le téléchargement aboutit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J1-320",
+   "desc": "320×640 : bouton visible dans la fenêtre, hauteur 44 px (≥ 44 px tactile), pas de débordement horizontal de la page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J2-320",
+   "desc": "320×640 : le téléchargement aboutit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J3",
+   "desc": "clavier : le bouton est atteint par Tab et son focus est visible (outline calculée)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J4",
+   "desc": "clavier : Entrée déclenche le téléchargement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J5",
+   "desc": "double clic : un seul fichier produit (bouton occupé pendant la préparation)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "J6",
+   "desc": "changement d'onglet pendant la préparation : l'export est abandonné (jamais de contenu périmé), aucun hôte résiduel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-perf",
+   "desc": "PDF perf : A4 paysage (841,9 × 595,3 pt), 3 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-perf",
+   "desc": "PDF perf : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-flux",
+   "desc": "PDF flux : A4 paysage (841,9 × 595,3 pt), 6 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-flux",
+   "desc": "PDF flux : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-plusvalue",
+   "desc": "PDF plusvalue : A4 paysage (841,9 × 595,3 pt), 6 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-plusvalue",
+   "desc": "PDF plusvalue : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-indicateurs",
+   "desc": "PDF indicateurs : A4 paysage (841,9 × 595,3 pt), 7 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-indicateurs",
+   "desc": "PDF indicateurs : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-graphiques",
+   "desc": "PDF graphiques : A4 paysage (841,9 × 595,3 pt), 10 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-graphiques",
+   "desc": "PDF graphiques : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-synthese",
+   "desc": "PDF synthese : A4 paysage (841,9 × 595,3 pt), 1 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-synthese",
+   "desc": "PDF synthese : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1-detail",
+   "desc": "PDF detail : A4 paysage (841,9 × 595,3 pt), 6 page(s)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2-detail",
+   "desc": "PDF detail : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K3",
+   "desc": "PDF Détail comptable : les 21 colonnes An.0…An.20 et « Δ YoY » présentes dans le PDF, en-têtes répétés sur chaque groupe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K4",
+   "desc": "PDF Détail comptable : le libellé « Produits d'exploitation » est répété une fois par groupe de colonnes (3 groupes)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L1",
+   "desc": "l'export n'écrit rien dans le stockage de l'application (étude identique avant/après)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L2",
+   "desc": "écran inchangé après l'export : mêmes KPI, onglet actif identique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L3",
+   "desc": "bouton « PDF » de l'en-tête présent et actif (export PDF global inchangé)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L4",
+   "desc": "le bouton « PDF » ouvre toujours le rapport PDF global (modal), sans lien avec l'export HTML",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L5",
+   "desc": "changement d'étude : chaque export porte le nom et les valeurs de SON étude (jamais de contenu périmé)",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

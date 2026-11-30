@@ -1,0 +1,127 @@
+PASS A1 bouton « Exporter HTML » présent sur Performance, libellé visible + icône
+PASS A2 bouton absent des onglets de saisie / glossaire / feedback (au moins 3 vérifiés)
+PASS A3-perf Performance : téléchargement d'un .html nommé return-ancien-t2-performance-AAAA-MM-JJ.html
+PASS A3-flux Flux de trésorerie : téléchargement d'un .html nommé return-ancien-t2-flux-de-tresorerie-AAAA-MM-JJ.html
+PASS A3-plusvalue Plus-value : téléchargement d'un .html nommé return-ancien-t2-plus-value-AAAA-MM-JJ.html
+PASS A3-indicateurs Indicateurs financiers : téléchargement d'un .html nommé return-ancien-t2-indicateurs-financiers-AAAA-MM-JJ.html
+PASS A3-graphiques Graphiques : téléchargement d'un .html nommé return-ancien-t2-graphiques-AAAA-MM-JJ.html
+PASS A3-synthese Synthèse IA : téléchargement d'un .html nommé return-ancien-t2-synthese-ia-AAAA-MM-JJ.html
+PASS A4 l'hôte hors écran est démonté après chaque export ; aucune erreur ni avertissement console dans l'application
+PASS B1-perf Performance : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-perf Performance : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-perf Performance : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-perf Performance : graphiques SVG intégrés = ceux de l'écran (2) ; aucun positionnement sticky/fixed résiduel
+PASS B5-perf Performance : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-perf Performance : tous les textes de l'écran (97) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-perf Performance : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B1-flux Flux de trésorerie : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-flux Flux de trésorerie : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-flux Flux de trésorerie : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-flux Flux de trésorerie : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel
+PASS B5-flux Flux de trésorerie : 3 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-flux Flux de trésorerie : tous les textes de l'écran (39) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-flux Flux de trésorerie : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B1-plusvalue Plus-value : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-plusvalue Plus-value : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-plusvalue Plus-value : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-plusvalue Plus-value : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel
+PASS B5-plusvalue Plus-value : 2 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-plusvalue Plus-value : tous les textes de l'écran (40) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-plusvalue Plus-value : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B1-indicateurs Indicateurs financiers : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-indicateurs Indicateurs financiers : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-indicateurs Indicateurs financiers : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-indicateurs Indicateurs financiers : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel
+PASS B5-indicateurs Indicateurs financiers : 2 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-indicateurs Indicateurs financiers : tous les textes de l'écran (85) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-indicateurs Indicateurs financiers : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B1-graphiques Graphiques : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-graphiques Graphiques : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-graphiques Graphiques : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-graphiques Graphiques : graphiques SVG intégrés = ceux de l'écran (1) ; aucun positionnement sticky/fixed résiduel
+PASS B5-graphiques Graphiques : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-graphiques Graphiques : tous les textes de l'écran (285) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-graphiques Graphiques : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B1-synthese Synthèse IA : document complet — doctype, lang=fr, UTF-8, titre « Return — Ancien T2 — … », styles intégrés
+PASS B2-synthese Synthèse IA : autonome — 0 requête réseau, 0 erreur console, 0 ressource externe, 1 seul bouton (impression), aucun contrôle, ni sidebar ni navigation
+PASS B3-synthese Synthèse IA : en-tête contextualisé (Bien, Type, Mode Projection, Généré le, Version) ; pied « Document généré depuis Return by YourStone »
+PASS B4-synthese Synthèse IA : graphiques SVG intégrés = ceux de l'écran (0) ; aucun positionnement sticky/fixed résiduel
+PASS B5-synthese Synthèse IA : 0 tableau(x) de l'écran retrouvés cellule par cellule (toutes lignes, colonnes, valeurs, ordre ; libellés répétés par groupe)
+PASS B6-synthese Synthèse IA : tous les textes de l'écran (15) figurent dans l'extrait (aucune section perdue, y compris sous la ligne de flottaison)
+PASS B7-synthese Synthèse IA : seul le contenu de l'onglet est exporté (aucune mention des autres onglets de navigation)
+PASS B8 Performance (défaut) : vue Synthèse et année analysée An.1 restituées en texte statique, sans liste déroulante ni boutons de vue
+PASS B9 sous-titre du document = vue exportée (« Synthèse »)
+PASS C1 année 7 choisie : l'extrait indique « Année analysée 2030 — An.7 » (texte) et les KPI portent « Année 2030 (An.7) » ; pas d'autre année proposée
+PASS C2 KPI de l'année 7 : chaque montant de l'écran figure dans l'extrait, dans le même ordre
+PASS C3 la sélection de l'écran n'est PAS modifiée par l'export (année 7 conservée, mêmes KPI)
+PASS C4 Détail comptable : 2 tableaux (23 colonnes, 20 ans + An.0 + Δ YoY) repris à l'identique — aucune colonne supprimée, groupes de 8 max, libellés répétés
+PASS C5 Détail comptable : sous-titre « Détail comptable », 20 années An.1…An.20 et An.0 distingué, aucune liste ni bouton de vue (comparaison insensible à la casse : innerText applique text-transform: uppercase des en-têtes)
+PASS C6 Détail comptable : chaque groupe ≤ 8 colonnes de données + libellés (lisibilité à l'impression)
+PASS C7 Détail comptable : tous les textes de l'écran présents dans l'extrait
+PASS C8 après export du Détail : vue Détail et année 7 inchangées à l'écran
+PASS D1 Rétrospectif : bouton présent ; export Performance téléchargé
+PASS D2 Rétrospectif : mode « Rétrospectif » dans l'en-tête ; document autonome
+PASS D3-flux Rétrospectif · Flux de trésorerie : tableaux et textes de l'écran retrouvés dans l'extrait
+PASS D3-plusvalue Rétrospectif · Plus-value : tableaux et textes de l'écran retrouvés dans l'extrait
+PASS D3-indicateurs Rétrospectif · Indicateurs financiers : tableaux et textes de l'écran retrouvés dans l'extrait
+PASS D3-graphiques Rétrospectif · Graphiques : tableaux et textes de l'écran retrouvés dans l'extrait
+PASS D4 Rétrospectif incomplet : le bandeau de complétude (texte intégral) figure dans l'extrait ; son bouton d'action est retiré ; un seul bandeau
+PASS D5 Projection, charges incomplètes : le bandeau d'avertissement est conservé (contenu), sans bouton d'action, une seule fois
+PASS E1 calcul bloqué : bouton présent mais DÉSACTIVÉ, explication visible et reliée (aria-describedby), aucun téléchargement au clic
+PASS E2 calcul bloqué : aucun fichier produit, aucun hôte hors écran monté
+PASS E3 calcul bloqué : le bouton PDF existant reste indisponible comme avant (« PDF ⛔ »)
+PASS E4 aucune année d'exploitation (résultats non exploitables) : bouton désactivé avec explication « Aucun résultat exploitable »
+PASS F1 synthèse non générée : extrait des indicateurs + mention « n'a pas été généré » ; boutons « Générer / Régénérer » absents ; 0 appel API
+PASS F2 synthèse générée : texte (2 intertitres + paragraphes) et note conservés dans l'extrait
+PASS F3 synthèse générée : l'export n'a déclenché AUCUN nouvel appel API (1 appel = la génération faite avant)
+PASS F4 synthèse générée : sans bouton « Régénérer » ; la synthèse reste affichée à l'écran après l'export
+PASS G1 nom de bien / adresse piégés : aucun HTML ni script injecté, aucune exécution (window.__pwn indéfini), valeurs affichées littéralement
+PASS G2 nom de fichier d'un bien piégé : caractères interdits supprimés
+PASS H1 anglais : bouton « Export HTML »
+PASS H2 anglais : six extraits en lang=en, libellés, bouton d'impression et pied de page en anglais, mode « Projection »
+PASS H3 anglais : Synthèse IA non générée — mention en anglais
+PASS H4 anglais : noms de fichiers basés sur le libellé anglais de l'onglet
+PASS I1-perf Performance : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I1-flux Flux de trésorerie : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I1-plusvalue Plus-value : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I1-indicateurs Indicateurs financiers : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I1-graphiques Graphiques : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I1-synthese Synthèse IA : le corps de l'extrait généré à 390 px est IDENTIQUE à celui généré à 1920 px (mise en page « bureau » indépendante de l'écran)
+PASS I2 Détail comptable : extrait 390 px ≡ extrait 1920 px
+PASS J1-1920 1920×1080 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page
+PASS J2-1920 1920×1080 : le téléchargement aboutit
+PASS J1-1365 1365×900 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page
+PASS J2-1365 1365×900 : le téléchargement aboutit
+PASS J1-1024 1024×768 : bouton visible dans la fenêtre, hauteur 36 px, pas de débordement horizontal de la page
+PASS J2-1024 1024×768 : le téléchargement aboutit
+PASS J1-390 390×844 : bouton visible dans la fenêtre, hauteur 44 px (≥ 44 px tactile), pas de débordement horizontal de la page
+PASS J2-390 390×844 : le téléchargement aboutit
+PASS J1-320 320×640 : bouton visible dans la fenêtre, hauteur 44 px (≥ 44 px tactile), pas de débordement horizontal de la page
+PASS J2-320 320×640 : le téléchargement aboutit
+PASS J3 clavier : le bouton est atteint par Tab et son focus est visible (outline calculée)
+PASS J4 clavier : Entrée déclenche le téléchargement
+PASS J5 double clic : un seul fichier produit (bouton occupé pendant la préparation)
+PASS J6 changement d'onglet pendant la préparation : l'export est abandonné (jamais de contenu périmé), aucun hôte résiduel
+PASS K1-perf PDF perf : A4 paysage (841,9 × 595,3 pt), 3 page(s)
+PASS K2-perf PDF perf : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-flux PDF flux : A4 paysage (841,9 × 595,3 pt), 6 page(s)
+PASS K2-flux PDF flux : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-plusvalue PDF plusvalue : A4 paysage (841,9 × 595,3 pt), 6 page(s)
+PASS K2-plusvalue PDF plusvalue : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-indicateurs PDF indicateurs : A4 paysage (841,9 × 595,3 pt), 7 page(s)
+PASS K2-indicateurs PDF indicateurs : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-graphiques PDF graphiques : A4 paysage (841,9 × 595,3 pt), 10 page(s)
+PASS K2-graphiques PDF graphiques : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-synthese PDF synthese : A4 paysage (841,9 × 595,3 pt), 1 page(s)
+PASS K2-synthese PDF synthese : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K1-detail PDF detail : A4 paysage (841,9 × 595,3 pt), 6 page(s)
+PASS K2-detail PDF detail : aucun débordement horizontal à l'impression (max droite 1123 ≤ 1123 px), bandeau d'aide masqué, bouton d'impression absent du PDF
+PASS K3 PDF Détail comptable : les 21 colonnes An.0…An.20 et « Δ YoY » présentes dans le PDF, en-têtes répétés sur chaque groupe
+PASS K4 PDF Détail comptable : le libellé « Produits d'exploitation » est répété une fois par groupe de colonnes (3 groupes)
+PASS L1 l'export n'écrit rien dans le stockage de l'application (étude identique avant/après)
+PASS L2 écran inchangé après l'export : mêmes KPI, onglet actif identique
+PASS L3 bouton « PDF » de l'en-tête présent et actif (export PDF global inchangé)
+PASS L4 le bouton « PDF » ouvre toujours le rapport PDF global (modal), sans lien avec l'export HTML
+PASS L5 changement d'étude : chaque export porte le nom et les valeurs de SON étude (jamais de contenu périmé)
+
+=== 125/125 ===

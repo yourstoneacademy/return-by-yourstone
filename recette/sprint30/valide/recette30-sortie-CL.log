@@ -1,0 +1,19 @@
+PASS C1 c6 : une barre FTDi par année d'exploitation (20), An.0 exclue ; une seule barre mise en évidence = An.7
+PASS C2 c6 : hauteur de chaque barre proportionnelle au FTDi du tableau (écart max 0.11px, tolérance 1,5)
+PASS C3 c6 : barres négatives sous la ligne de base, positives au-dessus (même ligne de base zéro)
+PASS C4 c6 : courbe CAF pointillée, légende CAF + FTDi (annuel), titre, sous-titre, pastille « An.7 · 2030 »
+PASS C5 c6 : zéro tracé (graduation « 0 » + ligne de base) et graduations arrondies en k€
+PASS C6 c6 : alternative textuelle role=img (période, année analysée, CAF et FTDi de l'année = KPI)
+PASS C7 c7 : DSCR, deux lignes de référence (seuil 1.0 et moyenne) avec étiquettes, légende, pastille, alternative textuelle
+PASS C8 c7 : l'étiquette de moyenne (['1.0', '0.73']) = moyenne simple des DSCR annuels du tableau (0.73) ; seuil = 1.0 ; titre inchangé
+PASS C9 c7 : le seuil 1.0 est tracé au-dessus de la moyenne (0 < moyenne < 1) ; échelle 0 → au moins 1,25
+PASS C10 onglet Graphiques : même moyenne DSCR et même légende de seuil que la Synthèse Flux
+PASS C11 année analysée = An.1 : pastille « An.1 · 2024 » sur c6 et c7 ; barre sélectionnée = la première
+PASS L1 EN : aucun libellé français dans la Synthèse (nouveaux libellés, KPI, aides, boutons)
+PASS L2 EN : libellés « Annual DSCR », « Analysed year », vues, bandeau de période
+PASS L3 EN : alternatives textuelles des deux graphiques en anglais
+PASS L4 EN : sélecteur, KPI et aides traduits ; aria-label du groupe de vues en anglais
+PASS L5 EN : Détail comptable — unité et note DSCR en anglais ; trois tableaux
+
+RECETTE 30 : 16/16
+console non vide : aucune erreur ni avertissement

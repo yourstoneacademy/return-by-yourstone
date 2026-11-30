@@ -1,0 +1,6 @@
+PASS E-sans étude sans emprunt (DSCR absent) : export valide, DSCR « — », message « graphique DSCR indisponible », un seul graphique, hors ligne
+PASS E-1an une seule année d'exploitation : export valide (message « au moins deux années » à la place du graphique)
+PASS E-retro Rétrospectif : export Synthèse valide, mode « Rétrospectif » en en-tête, textes présents
+
+RECETTE 30 : 3/3
+console non vide : aucune erreur ni avertissement

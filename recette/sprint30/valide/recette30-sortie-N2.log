@@ -1,0 +1,9 @@
+PASS N-indicateurs-Proje onglet Indicateurs financiers (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-indicateurs-Rétro onglet Indicateurs financiers (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-graphiques-Proje onglet Graphiques (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-graphiques-Rétro onglet Graphiques (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-synthese-Proje onglet Synthèse IA (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+PASS N-synthese-Rétro onglet Synthèse IA (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29
+
+RECETTE 30 : 6/6
+console non vide : aucune erreur ni avertissement

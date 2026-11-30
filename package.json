@@ -1,0 +1,26 @@
+{
+  "name": "yourstone-return",
+  "private": true,
+  "version": "3.57.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:domain": "node --test src/domain/__tests__/*.test.js",
+    "test:engine": "node --test src/engine/__tests__/*.test.js",
+    "test:application": "node --test src/application/__tests__/*.test.js",
+    "test:persistence": "node --test src/persistence/__tests__/*.test.js",
+    "test:ui": "node --test src/ui/__tests__/*.test.js src/pwa/__tests__/*.test.js",
+    "test": "node --test src/domain/__tests__/*.test.js src/engine/__tests__/*.test.js src/application/__tests__/*.test.js src/persistence/__tests__/*.test.js src/ui/__tests__/*.test.js src/pwa/__tests__/*.test.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "esbuild": "^0.21.5"
+  }
+}

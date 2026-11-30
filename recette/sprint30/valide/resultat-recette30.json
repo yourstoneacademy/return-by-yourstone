@@ -1,0 +1,687 @@
+{
+ "resultats": [
+  {
+   "id": "V1",
+   "desc": "Synthèse affichée par défaut ; contrôle segmenté (role=group + libellé) avec deux boutons",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V2",
+   "desc": "clic « Détail comptable » : trois tableaux, plus de Synthèse ; aria-pressed mis à jour",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V3",
+   "desc": "aller-retour Synthèse / Détail : mêmes valeurs dans les trois tableaux (aucun recalcul, aucun changement métier)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V4",
+   "desc": "changer de vue ou d'année n'écrit rien dans le stockage local ; aucun appel IA",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V5",
+   "desc": "après changement d'année et de vue : stockage local inchangé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V6",
+   "desc": "l'état est local : après un changement d'onglet puis retour, retour à Synthèse / An.1 (aucune persistance)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V7",
+   "desc": "bouton « Voir le détail comptable » de la Synthèse ouvre le Détail",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y1",
+   "desc": "sélecteur d'année : 20 options = années d'exploitation, An.0 absente, libellés « année civile — An.k », An.1 par défaut",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y2",
+   "desc": "sélecteur : étiquette liée (label for), indication, hauteur ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y3",
+   "desc": "le Détail comptable comporte An.0 + 20 années d'exploitation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y4",
+   "desc": "pour CHAQUE année (1…20) : CAF, FTDi, Cash Flow mensuel et DSCR des 4 KPI = valeurs du Détail comptable de la même année",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y5",
+   "desc": "pour chaque année : la période de chaque carte indique « Année <civile> (An.k) »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y6",
+   "desc": "sparklines : nombre de points = valeurs d'An.1 à l'année choisie (jamais d'année postérieure, An.0 exclue) — 20 années × 4 KPI",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y7",
+   "desc": "An.1 : aucune sparkline (un seul point), pas d'année future",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y8",
+   "desc": "DSCR annuel : libellé « DSCR annuel », aide « jamais cumulée », valeur = DSCR de l'année (varie d'une année à l'autre, ≠ moyenne)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y9",
+   "desc": "DSCR de l'An.20 ≠ DSCR de l'An.1 (annuel, non cumulé) et = tableau",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Y10",
+   "desc": "KPI : valeur principale, libellé, période, sous-libellé et aide présents sur les 4 cartes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C1",
+   "desc": "c6 : une barre FTDi par année d'exploitation (20), An.0 exclue ; une seule barre mise en évidence = An.7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C2",
+   "desc": "c6 : hauteur de chaque barre proportionnelle au FTDi du tableau (écart max 0.11px, tolérance 1,5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C3",
+   "desc": "c6 : barres négatives sous la ligne de base, positives au-dessus (même ligne de base zéro)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C4",
+   "desc": "c6 : courbe CAF pointillée, légende CAF + FTDi (annuel), titre, sous-titre, pastille « An.7 · 2030 »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C5",
+   "desc": "c6 : zéro tracé (graduation « 0 » + ligne de base) et graduations arrondies en k€",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C6",
+   "desc": "c6 : alternative textuelle role=img (période, année analysée, CAF et FTDi de l'année = KPI)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C7",
+   "desc": "c7 : DSCR, deux lignes de référence (seuil 1.0 et moyenne) avec étiquettes, légende, pastille, alternative textuelle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C8",
+   "desc": "c7 : l'étiquette de moyenne (['1.0', '0.73']) = moyenne simple des DSCR annuels du tableau (0.73) ; seuil = 1.0 ; titre inchangé",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C9",
+   "desc": "c7 : le seuil 1.0 est tracé au-dessus de la moyenne (0 < moyenne < 1) ; échelle 0 → au moins 1,25",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C10",
+   "desc": "onglet Graphiques : même moyenne DSCR et même légende de seuil que la Synthèse Flux",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C11",
+   "desc": "année analysée = An.1 : pastille « An.1 · 2024 » sur c6 et c7 ; barre sélectionnée = la première",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L1",
+   "desc": "EN : aucun libellé français dans la Synthèse (nouveaux libellés, KPI, aides, boutons)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L2",
+   "desc": "EN : libellés « Annual DSCR », « Analysed year », vues, bandeau de période",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L3",
+   "desc": "EN : alternatives textuelles des deux graphiques en anglais",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L4",
+   "desc": "EN : sélecteur, KPI et aides traduits ; aria-label du groupe de vues en anglais",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L5",
+   "desc": "EN : Détail comptable — unité et note DSCR en anglais ; trois tableaux",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-20 ans avec emprunt",
+   "desc": "20 ans avec emprunt : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-20 ans montants élevés",
+   "desc": "20 ans montants élevés : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-20 ans sans emprunt",
+   "desc": "20 ans sans emprunt : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-Rétrospectif",
+   "desc": "Rétrospectif : trois tableaux — mêmes lignes, libellés et valeurs que le Sprint 29 (hors symbole « € » retiré des cellules)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T1",
+   "desc": "trois tableaux de 22 colonnes (libellé + An.0 + An.1…An.20), lignes 6 / 5 / 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T2",
+   "desc": "ordre des lignes conservé (exploitation / investissement et FTDi / DSCR)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T3",
+   "desc": "An.0 visuellement distincte (en-tête et cellules) ; libellés fixes (sticky) ; chiffres tabulaires ; lignes alternées",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T4",
+   "desc": "1920×1080 : les 22 colonnes (An.0 + An.1…An.20) des trois tableaux tiennent sans défilement horizontal",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T5",
+   "desc": "pas de cellule tronquée (aucun texte masqué par débordement) dans les trois tableaux à 1920",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T6",
+   "desc": "note DSCR (seuils ≥ 1.0 / 0.6 – 1.0 / < 0.6) et unités (« Montants en euros ; DSCR en multiple (x) ») présentes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T7",
+   "desc": "interprétation du DSCR (3 classes) et symboles ✓ ~ ↓ cohérents avec la valeur (tolérance d'arrondi d'affichage ±0,005 autour des seuils 1.0 et 0.6)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1920-syn",
+   "desc": "1920px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (4 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1920-det",
+   "desc": "1920px Détail : aucun défilement horizontal nécessaire (toutes les périodes visibles), page sans débordement",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1365-syn",
+   "desc": "1365px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (4 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1365-det",
+   "desc": "1365px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1365-sticky",
+   "desc": "1365px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 275])",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1024-syn",
+   "desc": "1024px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (2 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1024-det",
+   "desc": "1024px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-1024-sticky",
+   "desc": "1024px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-390-syn",
+   "desc": "390px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (1 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-390-det",
+   "desc": "390px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-390-sticky",
+   "desc": "390px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-390-lab",
+   "desc": "390px : colonne des libellés réduite (≈ 112 px, jamais plus de 130 px) pour laisser la place aux données",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-320-syn",
+   "desc": "320px Synthèse : pas de débordement horizontal ; KPI et graphiques dans l'écran (1 colonne(s) de KPI) ; sélecteur et boutons de vue ≥ 40 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-320-det",
+   "desc": "320px Détail : le défilement reste CONTENU dans les tableaux (page sans débordement)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-320-sticky",
+   "desc": "320px : la colonne des libellés reste fixe pendant le défilement du tableau ([0, 0, 400])",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-320-lab",
+   "desc": "320px : colonne des libellés réduite (≈ 112 px, jamais plus de 130 px) pour laisser la place aux données",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K1",
+   "desc": "clavier : Tab depuis « Synthèse » → « Détail comptable » avec indicateur de focus visible",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K2",
+   "desc": "clavier : Entrée active le Détail comptable (aria-pressed=true)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K3",
+   "desc": "clavier : flèche bas sur le sélecteur d'année → An.2 ; les 4 KPI suivent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K4",
+   "desc": "aucun contrôle interactif sans nom accessible (boutons de vue, sélecteur, « Voir le détail »)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K5",
+   "desc": "graphiques : role=img + aria-label + <title> non vides ; contrôles de vue : aria-pressed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "K6",
+   "desc": "contraste des textes des cartes KPI ≥ 3:1 (grandes valeurs) — aucun texte sous ce seuil",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-perf-Proje",
+   "desc": "onglet Performance (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-perf-Rétro",
+   "desc": "onglet Performance (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-plusvalue-Proje",
+   "desc": "onglet Plus-value (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-plusvalue-Rétro",
+   "desc": "onglet Plus-value (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-indicateurs-Proje",
+   "desc": "onglet Indicateurs financiers (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-indicateurs-Rétro",
+   "desc": "onglet Indicateurs financiers (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-graphiques-Proje",
+   "desc": "onglet Graphiques (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-graphiques-Rétro",
+   "desc": "onglet Graphiques (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-synthese-Proje",
+   "desc": "onglet Synthèse IA (Projection avec emprunt) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-synthese-Rétro",
+   "desc": "onglet Synthèse IA (Rétrospectif) : balisage HTML (SVG, tableaux, styles) strictement identique au Sprint 29",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-1",
+   "desc": "[fr] export Synthèse An.7 : fichier hors ligne, 0 requête, 0 erreur, lang, 1 bouton (impression), aucun contrôle, 0 script externe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-2",
+   "desc": "[fr] export : titre « Flux de trésorerie », sous-titre = vue « Synthèse »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-3",
+   "desc": "[fr] export : l'année analysée choisie (2030 — An.7) est restituée en texte, pas en liste déroulante",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-4",
+   "desc": "[fr] export : les 4 KPI = KPI de l'écran (mêmes valeurs, An.7)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-5",
+   "desc": "[fr] export : graphiques c6 + c7 (20 barres, 2 lignes de référence), barre de l'année analysée = An.7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-6",
+   "desc": "[fr] export : tous les textes de l'écran présents dans le document",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-7",
+   "desc": "[fr] après l'export : année et vue affichées à l'écran inchangées",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-8",
+   "desc": "[fr] PDF A4 paysage (3 p.) : contenu présent, bouton d'impression absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-9",
+   "desc": "[fr] export Détail : sous-titre = vue « Détail comptable » ; 3 tableaux identiques à l'écran (22 colonnes regroupées 3 × 8/7/7) ; aucun contrôle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-10",
+   "desc": "[fr] export Détail : textes de l'écran présents ; An.0 à An.20 dans le PDF ; en-tête de tableau répété (6 p.)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-fr-11",
+   "desc": "[fr] export Détail : après l'export, la vue Détail reste active à l'écran",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-1",
+   "desc": "[en] export Synthèse An.7 : fichier hors ligne, 0 requête, 0 erreur, lang, 1 bouton (impression), aucun contrôle, 0 script externe",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-2",
+   "desc": "[en] export : titre « Cash flow », sous-titre = vue « Summary »",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-3",
+   "desc": "[en] export : l'année analysée choisie (2030 — An.7) est restituée en texte, pas en liste déroulante",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-4",
+   "desc": "[en] export : les 4 KPI = KPI de l'écran (mêmes valeurs, An.7)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-5",
+   "desc": "[en] export : graphiques c6 + c7 (20 barres, 2 lignes de référence), barre de l'année analysée = An.7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-6",
+   "desc": "[en] export : tous les textes de l'écran présents dans le document",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-7",
+   "desc": "[en] après l'export : année et vue affichées à l'écran inchangées",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-8",
+   "desc": "[en] PDF A4 paysage (3 p.) : contenu présent, bouton d'impression absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-9",
+   "desc": "[en] export Détail : sous-titre = vue « Accounting detail » ; 3 tableaux identiques à l'écran (22 colonnes regroupées 3 × 8/7/7) ; aucun contrôle",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-10",
+   "desc": "[en] export Détail : textes de l'écran présents ; An.0 à An.20 dans le PDF ; en-tête de tableau répété (6 p.)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-en-11",
+   "desc": "[en] export Détail : après l'export, la vue Détail reste active à l'écran",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-an",
+   "desc": "l'année exportée suit l'année affichée (An.3 puis An.15) : KPI, bandeau et repère différents ; 1 seule barre mise en évidence à chaque fois",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-ecran-s",
+   "desc": "export Synthèse (An.5) : corps identique depuis 1920, 1024 et 390 px (mise en page « bureau » indépendante de l'écran)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-ecran-d",
+   "desc": "export Détail : corps identique depuis 1920, 1024 et 390 px",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-sans",
+   "desc": "étude sans emprunt (DSCR absent) : export valide, DSCR « — », message « graphique DSCR indisponible », un seul graphique, hors ligne",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-1an",
+   "desc": "une seule année d'exploitation : export valide (message « au moins deux années » à la place du graphique)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-retro",
+   "desc": "Rétrospectif : export Synthèse valide, mode « Rétrospectif » en en-tête, textes présents",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-autre-perf",
+   "desc": "export de l'onglet Performance (non-régression) : tableaux et textes fidèles, hors ligne sans erreur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-autre-plusvalue",
+   "desc": "export de l'onglet Plus-value (non-régression) : tableaux et textes fidèles, hors ligne sans erreur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-autre-indicateurs",
+   "desc": "export de l'onglet Indicateurs financiers (non-régression) : tableaux et textes fidèles, hors ligne sans erreur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-autre-graphiques",
+   "desc": "export de l'onglet Graphiques (non-régression) : tableaux et textes fidèles, hors ligne sans erreur",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-autre-synthese",
+   "desc": "export de l'onglet Synthèse IA (non-régression) : tableaux et textes fidèles, hors ligne sans erreur",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "console": {
+  "V": [],
+  "Y": [],
+  "C": [],
+  "L": [],
+  "T": [],
+  "R1920": [],
+  "R1365": [],
+  "R1024": [],
+  "R390": [],
+  "R320": [],
+  "K": [],
+  "N": [],
+  "E-fr": [],
+  "E-en": []
+ },
+ "sections": [
+  "VY",
+  "CL",
+  "T",
+  "RK",
+  "N1",
+  "N2",
+  "E1fr",
+  "E1en",
+  "E2",
+  "E3",
+  "E4"
+ ]
+}

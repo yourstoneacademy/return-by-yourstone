@@ -1,0 +1,191 @@
+== 320 px / fr ==
+  PASS [320px-fr] A · aucun débordement horizontal global
+  PASS [320px-fr] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [320px-fr] A · bouton « + année » visible et dans l'écran
+  PASS [320px-fr] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [320px-fr] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [320px-fr] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [320px-fr] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [320px-fr] A · ajout d'une année : une pastille de plus
+  PASS [320px-fr] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [320px-fr] B · aucun débordement horizontal global
+  PASS [320px-fr] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [320px-fr] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [320px-fr] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [320px-fr] B · grille des étapes : 1 colonne(s) attendue(s) à 320 px
+  PASS [320px-fr] B · « Réduire » replie la carte (bandeau compact)
+  PASS [320px-fr] B · le bandeau compact rouvre la carte
+  PASS [320px-fr] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [320px-fr] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 320 px / en ==
+  PASS [320px-en] A · aucun débordement horizontal global
+  PASS [320px-en] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [320px-en] A · bouton « + année » visible et dans l'écran
+  PASS [320px-en] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [320px-en] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [320px-en] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [320px-en] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [320px-en] A · ajout d'une année : une pastille de plus
+  PASS [320px-en] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [320px-en] B · aucun débordement horizontal global
+  PASS [320px-en] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [320px-en] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [320px-en] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [320px-en] B · grille des étapes : 1 colonne(s) attendue(s) à 320 px
+  PASS [320px-en] B · « Réduire » replie la carte (bandeau compact)
+  PASS [320px-en] B · le bandeau compact rouvre la carte
+  PASS [320px-en] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [320px-en] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 360 px / fr ==
+  PASS [360px-fr] A · aucun débordement horizontal global
+  PASS [360px-fr] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [360px-fr] A · bouton « + année » visible et dans l'écran
+  PASS [360px-fr] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [360px-fr] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [360px-fr] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [360px-fr] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [360px-fr] A · ajout d'une année : une pastille de plus
+  PASS [360px-fr] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [360px-fr] B · aucun débordement horizontal global
+  PASS [360px-fr] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [360px-fr] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [360px-fr] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [360px-fr] B · grille des étapes : 1 colonne(s) attendue(s) à 360 px
+  PASS [360px-fr] B · « Réduire » replie la carte (bandeau compact)
+  PASS [360px-fr] B · le bandeau compact rouvre la carte
+  PASS [360px-fr] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [360px-fr] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 360 px / en ==
+  PASS [360px-en] A · aucun débordement horizontal global
+  PASS [360px-en] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [360px-en] A · bouton « + année » visible et dans l'écran
+  PASS [360px-en] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [360px-en] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [360px-en] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [360px-en] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [360px-en] A · ajout d'une année : une pastille de plus
+  PASS [360px-en] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [360px-en] B · aucun débordement horizontal global
+  PASS [360px-en] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [360px-en] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [360px-en] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [360px-en] B · grille des étapes : 1 colonne(s) attendue(s) à 360 px
+  PASS [360px-en] B · « Réduire » replie la carte (bandeau compact)
+  PASS [360px-en] B · le bandeau compact rouvre la carte
+  PASS [360px-en] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [360px-en] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 390 px / fr ==
+  PASS [390px-fr] A · aucun débordement horizontal global
+  PASS [390px-fr] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [390px-fr] A · bouton « + année » visible et dans l'écran
+  PASS [390px-fr] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [390px-fr] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [390px-fr] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [390px-fr] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [390px-fr] A · ajout d'une année : une pastille de plus
+  PASS [390px-fr] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [390px-fr] B · aucun débordement horizontal global
+  PASS [390px-fr] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [390px-fr] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [390px-fr] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [390px-fr] B · grille des étapes : 1 colonne(s) attendue(s) à 390 px
+  PASS [390px-fr] B · « Réduire » replie la carte (bandeau compact)
+  PASS [390px-fr] B · le bandeau compact rouvre la carte
+  PASS [390px-fr] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [390px-fr] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 390 px / en ==
+  PASS [390px-en] A · aucun débordement horizontal global
+  PASS [390px-en] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [390px-en] A · bouton « + année » visible et dans l'écran
+  PASS [390px-en] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [390px-en] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [390px-en] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [390px-en] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [390px-en] A · ajout d'une année : une pastille de plus
+  PASS [390px-en] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [390px-en] B · aucun débordement horizontal global
+  PASS [390px-en] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [390px-en] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [390px-en] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [390px-en] B · grille des étapes : 1 colonne(s) attendue(s) à 390 px
+  PASS [390px-en] B · « Réduire » replie la carte (bandeau compact)
+  PASS [390px-en] B · le bandeau compact rouvre la carte
+  PASS [390px-en] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [390px-en] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 768 px / fr ==
+  PASS [768px-fr] A · aucun débordement horizontal global
+  PASS [768px-fr] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [768px-fr] A · bouton « + année » visible et dans l'écran
+  PASS [768px-fr] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [768px-fr] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [768px-fr] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [768px-fr] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [768px-fr] A · ajout d'une année : une pastille de plus
+  PASS [768px-fr] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [768px-fr] B · aucun débordement horizontal global
+  PASS [768px-fr] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [768px-fr] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [768px-fr] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [768px-fr] B · grille des étapes : 2 colonne(s) attendue(s) à 768 px
+  PASS [768px-fr] B · « Réduire » replie la carte (bandeau compact)
+  PASS [768px-fr] B · le bandeau compact rouvre la carte
+  PASS [768px-fr] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [768px-fr] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 768 px / en ==
+  PASS [768px-en] A · aucun débordement horizontal global
+  PASS [768px-en] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [768px-en] A · bouton « + année » visible et dans l'écran
+  PASS [768px-en] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [768px-en] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [768px-en] A · toucher (tap) : première et dernière pastilles sélectionnables
+  PASS [768px-en] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [768px-en] A · ajout d'une année : une pastille de plus
+  PASS [768px-en] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [768px-en] B · aucun débordement horizontal global
+  PASS [768px-en] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [768px-en] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [768px-en] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [768px-en] B · grille des étapes : 2 colonne(s) attendue(s) à 768 px
+  PASS [768px-en] B · « Réduire » replie la carte (bandeau compact)
+  PASS [768px-en] B · le bandeau compact rouvre la carte
+  PASS [768px-en] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [768px-en] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 1365 px / fr ==
+  PASS [1365px-fr] A · aucun débordement horizontal global
+  PASS [1365px-fr] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [1365px-fr] A · bouton « + année » visible et dans l'écran
+  PASS [1365px-fr] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [1365px-fr] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [1365px-fr] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [1365px-fr] A · ajout d'une année : une pastille de plus
+  PASS [1365px-fr] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [1365px-fr] B · aucun débordement horizontal global
+  PASS [1365px-fr] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [1365px-fr] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [1365px-fr] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [1365px-fr] B · grille des étapes : 4 colonne(s) attendue(s) à 1365 px
+  PASS [1365px-fr] B · « Réduire » replie la carte (bandeau compact)
+  PASS [1365px-fr] B · le bandeau compact rouvre la carte
+  PASS [1365px-fr] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [1365px-fr] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+== 1365 px / en ==
+  PASS [1365px-en] A · aucun débordement horizontal global
+  PASS [1365px-en] A · le bouton « + année » ne recouvre pas la bande des pastilles
+  PASS [1365px-en] A · bouton « + année » visible et dans l'écran
+  PASS [1365px-en] A · bande d'années utilisable (largeur visible ≥ 150 px sauf desktop large)
+  PASS [1365px-en] A · les 3 pastilles sont atteignables, sans recouvrement, et sélectionnables par clic
+  PASS [1365px-en] A · clavier : Entrée sur le bouton › sélectionne l'année suivante
+  PASS [1365px-en] A · ajout d'une année : une pastille de plus
+  PASS [1365px-en] A · ajout d'une année : nouvelle pastille atteignable, aucun débordement global
+  PASS [1365px-en] B · aucun débordement horizontal global
+  PASS [1365px-en] B · carte « Démarrage guidé » entièrement dans la largeur utile
+  PASS [1365px-en] B · aucun texte, indicateur ou bouton ne dépasse le bord de la carte
+  PASS [1365px-en] B · bouton « Réduire/Collapse » visible dans la carte
+  PASS [1365px-en] B · grille des étapes : 4 colonne(s) attendue(s) à 1365 px
+  PASS [1365px-en] B · « Réduire » replie la carte (bandeau compact)
+  PASS [1365px-en] B · le bandeau compact rouvre la carte
+  PASS [1365px-en] B · clavier : Entrée sur « Réduire » replie la carte
+  PASS [1365px-en] B · l'action d'une étape (navigation vers l'onglet) fonctionne
+
+RÉSULTAT : 178/178 contrôles réussis
+Erreurs console hors avertissement préexistant : aucune (avertissement React préexistant observé 10 fois)

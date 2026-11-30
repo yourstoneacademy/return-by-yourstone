@@ -1,0 +1,6 @@
+PASS E-an l'année exportée suit l'année affichée (An.3 puis An.15) : KPI, bandeau et repère différents ; 1 seule barre mise en évidence à chaque fois
+PASS E-ecran-s export Synthèse (An.5) : corps identique depuis 1920, 1024 et 390 px (mise en page « bureau » indépendante de l'écran)
+PASS E-ecran-d export Détail : corps identique depuis 1920, 1024 et 390 px
+
+RECETTE 30 : 3/3
+console non vide : aucune erreur ni avertissement

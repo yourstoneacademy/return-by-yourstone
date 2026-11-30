@@ -1,0 +1,21 @@
+NON-RÉGRESSION — SPRINT 30 (code final ; Chromium headless ; Sprint 29 pris comme référence « avant » sur le port 5190, Sprint 30 sur 5173)
+
+Résultats (un fichier journal par exécution) :
+- r29   : recette Sprint 29 (export HTML des six onglets, PDF) ........................................ 125/125
+- r28   : recette Sprint 28 (Performance) ...................................................................... 58/58
+- r26   : recette Sprint 26 (sidebar) FR ....................................................................... 110/110 ; EN : 12/12
+- r25s30: recette Sprint 25 — copie ADAPTÉE au Sprint 30 (recette25_s30.py) ................................. 36/36
+          La copie du Sprint 27 (r25) donne 33/36 : A2, C2, C3 lisent les tableaux de Flux sans ouvrir la vue « Détail comptable » (Flux s'ouvre
+          désormais sur la Synthèse). Adaptation de même nature que celle du Sprint 27 pour Performance ; valeurs identiques (voir recette30 T-*).
+- r21   : recette Sprint 21 (responsive, en-tête, PDF existant) ................................................. 102/102
+- r22   : recette Sprint 22, copie adaptée Sprint 26, 5 largeurs : 320+360 = 72/72 ; 390+768 = 72/72 ; 1365 = 34/34 ... 178/178 (séries séparées : une commande est limitée à ~5 min)
+- r24   : recette Sprint 24 : FR 1365 = 32/32 ; EN 1365 = 32/32 ; FR 390 = 33/33 (K16/K17, intermittents au Sprint 29, n'ont pas échoué)
+- r20   : recette Sprint 20, comparée à la livraison Sprint 29 ................................................. 50/51
+          Seul écart : R8 « vue Flux de trésorerie : texte identique » — ÉCART VOULU (onglet refondu). Les autres vues de résultats sont identiques.
+- r27   : recette Sprint 27 ..................................................................................... 46/55
+          Mêmes 9 écarts que sur les Sprints 28 et 29 (D3, L1, R2, R3, S4, S5, S6, S8, Y2) : ancien comportement « dernière année », volontairement remplacé au Sprint 28.
+Preuve de l'identité des cinq autres onglets : `recette30.py` section N (balisage HTML complet, Projection et Rétrospectif, comparé au Sprint 29) : 10/10.
+
+Portabilité (préexistant) : recette25 et recette27 appellent des scripts Node par chemins absolus d'une ancienne session (/home/claude/work/recette25|27 et /home/claude/work/w25|w27/return-app-complet) :
+créer ces chemins par liens symboliques. Rejeu depuis une COPIE de recette/ : aucun fichier de preuves des sprints précédents n'a été modifié.
+Environnement : une commande dure au plus ~5 minutes et les processus d'arrière-plan ne survivent pas entre deux commandes : lancer chaque recette séparément (recette30.py accepte SECTIONS=V,Y,… et TAG=…). Deux serveurs Vite ne doivent pas partager le même cache (`cacheDir` distinct).

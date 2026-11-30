@@ -1,0 +1,292 @@
+[
+ {
+  "ok": true,
+  "nom": "Détail : VNR, Dotation, Amortissements cumulés puis VNC, dans cet ordre",
+  "detail": "['vv', 'prix', 'pv-annuelle', 'pv-cumulee', 'reval', 'crd', 'capital', 'vnr', 'dotation', 'amort-cumule', 'vnc', 'impot', 'enp']"
+ },
+ {
+  "ok": true,
+  "nom": "Détail : 13 lignes (10 d'origine + dotation + cumul + VNC)",
+  "detail": "13"
+ },
+ {
+  "ok": true,
+  "nom": "Libellé « VNC (Valeur nette comptable) »",
+  "detail": "VNC(Valeurnettecomptable)"
+ },
+ {
+  "ok": true,
+  "nom": "VNC An.0 = prix d'achat + mobilier = 208 000",
+  "detail": "['VNC(Valeurnettecomptable)', '208000', '204533']"
+ },
+ {
+  "ok": true,
+  "nom": "VNC An.1 = 208 000 − 3 467 = 204 533",
+  "detail": "204533"
+ },
+ {
+  "ok": true,
+  "nom": "VNC An.2 = 201 067 ; An.15 = 156 000 ; An.16 = 153 867",
+  "detail": "201067 156000 153867"
+ },
+ {
+  "ok": true,
+  "nom": "Cohérence : VNC = 208 000 − amortissements cumulés sur toute la ligne (An.0…An.20)",
+  "detail": "['0', '3467', '6933'] ['208000', '204533', '201067']"
+ },
+ {
+  "ok": true,
+  "nom": "Horizon : 21 colonnes de valeurs (An.0…An.20), pas d'An.21",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Impôt de revente An.0 = 0 (résultat 205 000 − 208 000 < 0)",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Impôt An.10 ≈ 14 890 (barème 15 % puis 25 %)",
+  "detail": "-14890"
+ },
+ {
+  "ok": true,
+  "nom": "Flux exceptionnel de revente An.10 = VNR − impôt",
+  "detail": "129435 144325"
+ },
+ {
+  "ok": true,
+  "nom": "Libellé de la ligne : « Flux exceptionnel de revente »",
+  "detail": "Fluxexceptionnelderevente"
+ },
+ {
+  "ok": true,
+  "nom": "Note explicative imposée présente",
+  "detail": "Flux exceptionnel de revente = Valeur nette de revente (valeur vénale − CRD) − i"
+ },
+ {
+  "ok": true,
+  "nom": "Note fiscale mise à jour (barème IS, plus « neutralisé à 0 »)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Détail à 1440 px : pas de défilement horizontal",
+  "detail": "{'wrap': 1132, 'scroll': 1132}"
+ },
+ {
+  "ok": true,
+  "nom": "Synthèse : tableau « Évolution de la valeur patrimoniale » supprimé",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Synthèse : notes du tableau supprimées",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Synthèse : 4 KPI conservés",
+  "detail": "4"
+ },
+ {
+  "ok": true,
+  "nom": "Sélecteur : An.1 … An.20, An.0 exclu, An.1 par défaut",
+  "detail": "['2024 — An.1', '2025 — An.2', '2043 — An.20']"
+ },
+ {
+  "ok": true,
+  "nom": "KPI An.1 : valeur vénale 209 100 € (205 000 × 1,02)",
+  "detail": "['VALEURVÉNALEESTIMÉE', '209100', \"+9100vsprixd'achat\", '↗5973', 'PLUS-VALUELATENTECUMULÉE', '9100']"
+ },
+ {
+  "ok": true,
+  "nom": "Changement d'année : les KPI changent (An.1 → An.10)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "KPI An.10 : valeur vénale 249 894 €",
+  "detail": "VALEURVÉNALEESTIMÉE249894+49894vsprixd'achat↗5973PLUS-VALUELATENTECUMULÉE49894Valeurvénale-prixd'achat↗5973VALEURNETTEDEREVENTE144325Valeurvénale-CRD↗18266ENRIC"
+ },
+ {
+  "ok": true,
+  "nom": "Dernière année sélectionnable (An.20) : valeur vénale 205 000 × 1,02^20 = 304 619",
+  "detail": "VALEURVÉNALEESTIMÉE304619+104619vsprixd'achat↗5973PLUS-VALUELATENTECUMULÉE104619Valeurvénale-prixd'achat↗5973VALEURNETTEDEREVENTE304619Valeurvénale-CRD↗18266ENR"
+ },
+ {
+  "ok": true,
+  "nom": "Retour An.1 : KPI identiques à l'état initial",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Retour sur le Détail comptable : conservé et fonctionnel (13 lignes)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Retour Synthèse : l'année choisie est conservée pendant la session d'écran (An.1)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Synthèse : pas de débordement horizontal (desktop)",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Tableau EPN (onglet Synthèse) : ligne « Flux exceptionnel de revente » alignée sur le Détail (An.10)",
+  "detail": "['Fluxexceptionnelderevente', '25000'] ['129435'] / 129435"
+ },
+ {
+  "ok": true,
+  "nom": "Aucun ancien libellé « Enrichissement net patrimonial » dans l'onglet Synthèse",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Onglet Performance : s'affiche",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Onglet Flux de trésorerie : s'affiche",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Onglet Indicateurs financiers : s'affiche",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Onglet Régime Fiscal : s'affiche",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Performance Détail : fonctionnel (tableau CDR)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Console : aucune erreur (Projection desktop)",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "nom": "Mobilier vide : VNC An.0 = 200 000 (prix d'achat seul)",
+  "detail": "200000"
+ },
+ {
+  "ok": true,
+  "nom": "Horizon 10 ans : VNC An.0…An.10, 11 valeurs",
+  "detail": "12"
+ },
+ {
+  "ok": true,
+  "nom": "Simulation courte (10 ans) : sélecteur An.1…An.10",
+  "detail": "['2032 — An.9', '2033 — An.10']"
+ },
+ {
+  "ok": true,
+  "nom": "Simulation de 2 ans : sélecteur An.1…An.2 uniquement",
+  "detail": "['2024 — An.1', '2025 — An.2']"
+ },
+ {
+  "ok": true,
+  "nom": "Rétrospectif : ligne VNC présente sous Amortissements cumulés",
+  "detail": "['vv', 'prix', 'pv-annuelle', 'pv-cumulee', 'reval', 'crd', 'capital', 'vnr', 'dotation', 'amort-cumule', 'vnc', 'impot', 'enp']"
+ },
+ {
+  "ok": true,
+  "nom": "Rétrospectif : VNC An.0 = valeur d'origine (aucun amortissement) et VNC = origine − cumul sur toutes les colonnes",
+  "detail": "['VNC(Valeurnettecomptable)', '100000', '97000', '94000'] ['Amortissementscumulés', '0', '3000', '6000']"
+ },
+ {
+  "ok": true,
+  "nom": "Rétrospectif : sélecteur sur les années réelles seulement (An.0 exclu)",
+  "detail": "['2022 — An.1', '2023 — An.2', '2024 — An.3']"
+ },
+ {
+  "ok": true,
+  "nom": "Console : aucune erreur (Rétrospectif)",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : Synthèse sans débordement horizontal",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : sélecteur visible et utilisable",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : KPI mis à jour",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : Détail sans débordement de page",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : ligne VNC visible dans le Détail",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Tablette 820 : console sans erreur",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : Synthèse sans débordement horizontal",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : sélecteur visible et utilisable",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : KPI mis à jour",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : Détail sans débordement de page",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : ligne VNC visible dans le Détail",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Mobile 390 : console sans erreur",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "nom": "EN : « Exceptional resale flow » et « Net book value (NBV) » ; ancien libellé absent",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "nom": "Export HTML (Synthèse Plus-value) : produit, année choisie (An.7) reprise, aucun ancien libellé",
+  "detail": "17812 octets"
+ },
+ {
+  "ok": true,
+  "nom": "Export HTML (Détail comptable) : contient la ligne VNC et le flux exceptionnel",
+  "detail": "107017 octets"
+ }
+]

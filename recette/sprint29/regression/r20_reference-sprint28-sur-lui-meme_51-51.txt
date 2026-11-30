@@ -1,0 +1,63 @@
+R1 — tableau de bord : agrégats et cartes (FR)
+  PASS [R1] Bureau : avis d'exclusion avec le nombre de biens (1) et le nom du bien
+  PASS [R1] Bureau : les biens valides restent agrégés (CAF totale chiffrée, pas « Indisponible »)
+  PASS [R1] Portefeuille : un seul bien porte l'état « Calcul impossible » (Bien B, année 1)
+  PASS [R1] la carte permet d'ouvrir l'étude concernée
+  PASS [R1] tous les biens bloqués : indicateurs agrégés « Indisponible » (aucun total trompeur)
+  PASS [R1] tous les biens bloqués : avis d'exclusion présent
+R2 — comparaison multi-biens
+  PASS [R2] le bien bloqué reste dans la comparaison, signalé « Calcul impossible » avec année et valeur
+  PASS [R2] les trois biens sont présents dans l'en-tête
+  PASS [R2] valeurs du bien bloqué : « Indisponible », aucun chiffre trompeur
+  PASS [R2] les biens valides restent consultables (état « Calculé », rendements chiffrés)
+  PASS [R2] « Ouvrir l'étude pour corriger » ferme la comparaison et ouvre l'étude
+R3 — étude bloquée : vues, PDF, synthèse IA, aucun appel réseau
+  PASS [R3] vue Performance : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Performance : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] vue Flux de trésorerie : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Flux de trésorerie : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] vue Plus-value : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Plus-value : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] vue Indicateurs financiers : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Indicateurs financiers : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] vue Graphiques : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Graphiques : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] vue Synthèse IA : « Calcul impossible », année 1 et valeur « abc »
+  PASS [R3] vue Synthèse IA : résultats déclarés indisponibles + bouton de correction
+  PASS [R3] Synthèse IA : indisponibilité explicite (y compris d'une synthèse précédente)
+  PASS [R3] Synthèse IA : aucun bouton de génération
+  PASS [R3] aucune requête réseau externe (aucune génération IA) pendant la visite
+  PASS [R3] bouton PDF réellement désactivé (disabled) avec explication accessible
+  PASS [R3] l'explication de l'indisponibilité du PDF est visible dans l'état bloqué
+R4 — correction : reprise automatique des calculs, données intactes
+  PASS [R4] départ : bloqué
+  PASS [R4] saisie de l'IS de l'année concernée ouverte, message d'erreur près du champ
+  PASS [R4] IS corrigé (« 0 ») sans recharger : calcul repris, bandeau levé
+  PASS [R4] PDF de nouveau actif
+  PASS [R4] export PDF valide : la fenêtre d'export s'ouvre (comportement inchangé)
+R5 — étude avec capital remboursé saisi (chemin Étude / vue à prototype)
+  PASS [R5] IS invalide détecté et calcul bloqué malgré capital_rembourse
+R6 — interface en anglais
+  PASS [R6] Overview : avis d'exclusion en anglais
+  PASS [R6] Portfolio : état de la carte en anglais
+  PASS [R6] comparaison : « Calculation impossible », bouton d'ouverture et statut « Calculated » en anglais
+  PASS [R6] vue de résultats : bandeau en anglais, résultats indisponibles, PDF indisponible
+  PASS [R6] bouton PDF désactivé avec explication en anglais
+R7 — mobile 390 px
+  PASS [R7] mobile : message d'erreur du champ IS visible et dans l'écran (390 px)
+  PASS [R7] mobile : bandeau « Calcul impossible » visible et dans l'écran
+  (info) largeur de page mobile : Sprint 20=390 px, Sprint 19=390 px, viewport=390 px (débordement préexistant du Workspace)
+  PASS [R7] mobile : le bandeau n'ajoute aucun débordement horizontal (largeur de page <= Sprint 19)
+R8 — Projection et non-régression (livraison Sprint 19)
+  PASS [R8] Projection : ni bandeau ni PDF désactivé
+  PASS [R8] étude valide, vue Performance : texte identique Sprint 19 / Sprint 20
+  PASS [R8] étude valide, vue Flux de trésorerie : texte identique Sprint 19 / Sprint 20
+  PASS [R8] étude valide, vue Plus-value : texte identique Sprint 19 / Sprint 20
+  PASS [R8] étude valide, vue Indicateurs financiers : texte identique Sprint 19 / Sprint 20
+  PASS [R8] étude valide, vue Graphiques : texte identique Sprint 19 / Sprint 20
+  PASS [R8] étude valide, vue Synthèse IA : texte identique Sprint 19 / Sprint 20
+  PASS [R8] portefeuille valide, onglet Bureau : texte identique Sprint 19 / Sprint 20
+  PASS [R8] portefeuille valide, onglet Portefeuille : texte identique Sprint 19 / Sprint 20
+
+RÉSULTAT : 51/51 contrôles réussis
+Erreurs console hors avertissement React préexistant : aucune

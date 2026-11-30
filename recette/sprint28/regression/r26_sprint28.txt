@@ -1,0 +1,112 @@
+PASS A1-dash-D [dashboard, déployée] largeur du conteneur = 220 px 
+PASS A2-dash-D [dashboard, déployée] flex-shrink 0, overflow-x hidden, transition « width 0.18s ease » 
+PASS A3-dash-D [dashboard, déployée] labels, groupe, profil (nom, plan) et identité (nom, version) visibles 
+PASS A7-dash-D [dashboard, déployée] bouton de bascule en haut de la sidebar, dans une bande dédiée, intitulé « Réduire le menu » (aria-label + title), double chevron 
+PASS A8-dash-D [dashboard, déployée] le bouton de bascule est le premier élément focalisable de la sidebar 
+PASS A9-dash-D [dashboard, déployée] fond actif neutre conservé sur « Portefeuille » (workspace : Guide non actif) 
+PASS A10-dash-D [dashboard, déployée] le menu utilisateur s'ouvre, entièrement visible (4 entrées, dans la fenêtre) 
+PASS A11-dash-D [dashboard, déployée] Échap referme le menu utilisateur 
+PASS A12-dash-D [dashboard, déployée] aucun débordement horizontal 
+PASS A1-dash-R [dashboard, rétractée] largeur du conteneur = 60 px 
+PASS A2-dash-R [dashboard, rétractée] flex-shrink 0, overflow-x hidden, transition « width 0.18s ease » 
+PASS A3-dash-R [dashboard, rétractée] labels, labels de groupe, nom/plan du profil et version non rendus 
+PASS A4-dash-R [dashboard, rétractée] icônes visibles et centrées dans les 60 px (écart ≤ 1,5 px) 
+PASS A5-dash-R [dashboard, rétractée] cibles cliquables ≥ 44 × 44 px (bascule, navigation, Guide, profil) 
+PASS A6-dash-R [dashboard, rétractée] aria-label ET title descriptifs sur tous les boutons 
+PASS A7-dash-R [dashboard, rétractée] bouton de bascule en haut de la sidebar, dans une bande dédiée, intitulé « Déployer le menu » (aria-label + title), double chevron 
+PASS A8-dash-R [dashboard, rétractée] le bouton de bascule est le premier élément focalisable de la sidebar 
+PASS A9-dash-R [dashboard, rétractée] fond actif neutre conservé sur « Portefeuille » (workspace : Guide non actif) 
+PASS A10-dash-R [dashboard, rétractée] le menu utilisateur s'ouvre, entièrement visible (4 entrées, dans la fenêtre) 
+PASS A11-dash-R [dashboard, rétractée] Échap referme le menu utilisateur 
+PASS A12-dash-R [dashboard, rétractée] aucun débordement horizontal 
+PASS A1-work-D [workspace, déployée] largeur du conteneur = 220 px 
+PASS A2-work-D [workspace, déployée] flex-shrink 0, overflow-x hidden, transition « width 0.18s ease » 
+PASS A3-work-D [workspace, déployée] labels, groupe, profil (nom, plan) et identité (nom, version) visibles 
+PASS A7-work-D [workspace, déployée] bouton de bascule en haut de la sidebar, dans une bande dédiée, intitulé « Réduire le menu » (aria-label + title), double chevron 
+PASS A8-work-D [workspace, déployée] le bouton de bascule est le premier élément focalisable de la sidebar 
+PASS A9-work-D [workspace, déployée] fond actif neutre conservé sur « Portefeuille » (workspace : Guide non actif) 
+PASS A10-work-D [workspace, déployée] le menu utilisateur s'ouvre, entièrement visible (4 entrées, dans la fenêtre) 
+PASS A11-work-D [workspace, déployée] Échap referme le menu utilisateur 
+PASS A12-work-D [workspace, déployée] aucun débordement horizontal 
+PASS A1-work-R [workspace, rétractée] largeur du conteneur = 60 px 
+PASS A2-work-R [workspace, rétractée] flex-shrink 0, overflow-x hidden, transition « width 0.18s ease » 
+PASS A3-work-R [workspace, rétractée] labels, labels de groupe, nom/plan du profil et version non rendus 
+PASS A4-work-R [workspace, rétractée] icônes visibles et centrées dans les 60 px (écart ≤ 1,5 px) 
+PASS A5-work-R [workspace, rétractée] cibles cliquables ≥ 44 × 44 px (bascule, navigation, Guide, profil) 
+PASS A6-work-R [workspace, rétractée] aria-label ET title descriptifs sur tous les boutons 
+PASS A7-work-R [workspace, rétractée] bouton de bascule en haut de la sidebar, dans une bande dédiée, intitulé « Déployer le menu » (aria-label + title), double chevron 
+PASS A8-work-R [workspace, rétractée] le bouton de bascule est le premier élément focalisable de la sidebar 
+PASS A9-work-R [workspace, rétractée] fond actif neutre conservé sur « Portefeuille » (workspace : Guide non actif) 
+PASS A10-work-R [workspace, rétractée] le menu utilisateur s'ouvre, entièrement visible (4 entrées, dans la fenêtre) 
+PASS A11-work-R [workspace, rétractée] Échap referme le menu utilisateur 
+PASS A12-work-R [workspace, rétractée] aucun débordement horizontal 
+PASS B1-dash [dashboard] valeur par défaut : déployée, aucune écriture au montage (clé absente) 
+PASS B2-dash [dashboard] clic sur « Réduire » : 60 px, clé ys:sidebarCollapsed = "true", bouton devient « Déployer le menu » 
+PASS B3-dash [dashboard] clic sur « Déployer » : 220 px, clé = "false" 
+PASS B1-work [workspace] valeur par défaut : déployée, aucune écriture au montage (clé absente) 
+PASS B2-work [workspace] clic sur « Réduire » : 60 px, clé ys:sidebarCollapsed = "true", bouton devient « Déployer le menu » 
+PASS B3-work [workspace] clic sur « Déployer » : 220 px, clé = "false" 
+PASS B4-dash-true [dashboard] rechargement avec ys:sidebarCollapsed = 'true' : largeur constante 60 px dès la première peinture (aucun flash) 
+PASS B4-dash-false [dashboard] rechargement avec ys:sidebarCollapsed = 'false' : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B4-dash-None [dashboard] rechargement avec ys:sidebarCollapsed = None : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B4-dash-abc [dashboard] rechargement avec ys:sidebarCollapsed = 'abc' : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B4-work-true [workspace] rechargement avec ys:sidebarCollapsed = 'true' : largeur constante 60 px dès la première peinture (aucun flash) 
+PASS B4-work-false [workspace] rechargement avec ys:sidebarCollapsed = 'false' : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B4-work-None [workspace] rechargement avec ys:sidebarCollapsed = None : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B4-work-abc [workspace] rechargement avec ys:sidebarCollapsed = 'abc' : largeur constante 220 px dès la première peinture (aucun flash) 
+PASS B5 Préférence unique : réduite sur le Dashboard → l'ouverture d'une étude garde la sidebar réduite (60 px) 
+PASS B6 Préférence unique : déployée dans l'étude → retour au Dashboard (Portefeuille) : sidebar déployée (220 px), clé = "false" 
+PASS C1-dash [dashboard] Tab atteint le bouton de bascule ; anneau de focus visible (outline non nul) 
+PASS C2-dash [dashboard] Entrée réduit la sidebar ; le focus reste sur le bouton (pas de remontage) 
+PASS C3-dash [dashboard] Espace déploie la sidebar ; le focus reste sur le bouton 
+PASS C4-dash [dashboard, rétractée] Tab continue vers les boutons icônes, focus visible 
+PASS C5-dash [dashboard, rétractée] le profil s'ouvre au clavier (Entrée) et le menu est entièrement visible 
+PASS C1-work [workspace] Tab atteint le bouton de bascule ; anneau de focus visible (outline non nul) 
+PASS C2-work [workspace] Entrée réduit la sidebar ; le focus reste sur le bouton (pas de remontage) 
+PASS C3-work [workspace] Espace déploie la sidebar ; le focus reste sur le bouton 
+PASS C4-work [workspace, rétractée] Tab continue vers les boutons icônes, focus visible 
+PASS C5-work [workspace, rétractée] le profil s'ouvre au clavier (Entrée) et le menu est entièrement visible 
+PASS D1-dash-1365-D [dashboard] 1365×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-1365-R [dashboard] 1365×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-1024-D [dashboard] 1024×768, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-1024-R [dashboard] 1024×768, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-768-D [dashboard] 768×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-768-R [dashboard] 768×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-600-D [dashboard] 600×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-dash-600-R [dashboard] 600×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-1365-D [workspace] 1365×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-1365-R [workspace] 1365×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-1024-D [workspace] 1024×768, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-1024-R [workspace] 1024×768, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-768-D [workspace] 768×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-768-R [workspace] 768×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-600-D [workspace] 600×900, déployée : sidebar 220 px, bouton de bascule présent, aucun débordement horizontal 
+PASS D1-work-600-R [workspace] 600×900, rétractée : sidebar 60 px, bouton de bascule présent, aucun débordement horizontal 
+PASS E1-dash-599 [dashboard] 599 px : aucune sidebar desktop, aucun bouton de rétraction, hamburger présent ; préférence stockée = true 
+PASS E2-dash-599 [dashboard] 599 px : tiroir ouvert de 260 px, libellés visibles malgré la préférence « rétractée » (jamais réduit), sans bouton de rétraction 
+PASS E3-dash-599 [dashboard] 599 px : aucun débordement horizontal avec le tiroir ouvert 
+PASS E4-dash-599 [dashboard] 599 px : un clic sur l'overlay ferme le tiroir 
+PASS E5-dash-599 [dashboard] 599 px : choisir une entrée ferme automatiquement le tiroir 
+PASS E6-dash-599 [dashboard] 599 px : la préférence n'est pas modifiée par l'usage du tiroir (true) 
+PASS E1-dash-390 [dashboard] 390 px : aucune sidebar desktop, aucun bouton de rétraction, hamburger présent ; préférence stockée = true 
+PASS E2-dash-390 [dashboard] 390 px : tiroir ouvert de 260 px, libellés visibles malgré la préférence « rétractée » (jamais réduit), sans bouton de rétraction 
+PASS E3-dash-390 [dashboard] 390 px : aucun débordement horizontal avec le tiroir ouvert 
+PASS E4-dash-390 [dashboard] 390 px : un clic sur l'overlay ferme le tiroir 
+PASS E5-dash-390 [dashboard] 390 px : choisir une entrée ferme automatiquement le tiroir 
+PASS E6-dash-390 [dashboard] 390 px : la préférence n'est pas modifiée par l'usage du tiroir (true) 
+PASS E1-work-599 [workspace] 599 px : aucune sidebar desktop, aucun bouton de rétraction, hamburger présent ; préférence stockée = true 
+PASS E2-work-599 [workspace] 599 px : tiroir ouvert de 260 px, libellés visibles malgré la préférence « rétractée » (jamais réduit), sans bouton de rétraction 
+PASS E3-work-599 [workspace] 599 px : aucun débordement horizontal avec le tiroir ouvert 
+PASS E4-work-599 [workspace] 599 px : un clic sur l'overlay ferme le tiroir 
+PASS E5-work-599 [workspace] 599 px : choisir une entrée ferme automatiquement le tiroir 
+PASS E6-work-599 [workspace] 599 px : la préférence n'est pas modifiée par l'usage du tiroir (true) 
+PASS E1-work-390 [workspace] 390 px : aucune sidebar desktop, aucun bouton de rétraction, hamburger présent ; préférence stockée = true 
+PASS E2-work-390 [workspace] 390 px : tiroir ouvert de 260 px, libellés visibles malgré la préférence « rétractée » (jamais réduit), sans bouton de rétraction 
+PASS E3-work-390 [workspace] 390 px : aucun débordement horizontal avec le tiroir ouvert 
+PASS E4-work-390 [workspace] 390 px : un clic sur l'overlay ferme le tiroir 
+PASS E5-work-390 [workspace] 390 px : choisir une entrée ferme automatiquement le tiroir 
+PASS E6-work-390 [workspace] 390 px : la préférence n'est pas modifiée par l'usage du tiroir (true) 
+PASS E7 Passage de 599 à 600 px : la sidebar desktop réapparaît dans l'état mémorisé (rétractée, 60 px) 
+PASS E8 Retour à 599 px : sidebar desktop retirée, hamburger de retour, préférence intacte 
+console erreurs: 0 avertissements: 0
+[apres] 110/110

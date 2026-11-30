@@ -1,0 +1,13 @@
+PASS EN1-dash-D [EN, dashboard, expanded] toggle aria-label and title = « Collapse menu » 
+PASS EN2-dash-D [EN, dashboard, expanded] labels rendered in English (Guide, Plan) and « Collapse menu » 
+PASS EN3-dash-D [EN, dashboard] no console error, no horizontal overflow 
+PASS EN1-dash-R [EN, dashboard, collapsed] toggle aria-label and title = « Expand menu » 
+PASS EN2-dash-R [EN, dashboard, collapsed] no label rendered in the sidebar (only the avatar initial remains) 
+PASS EN3-dash-R [EN, dashboard] no console error, no horizontal overflow 
+PASS EN1-work-D [EN, workspace, expanded] toggle aria-label and title = « Collapse menu » 
+PASS EN2-work-D [EN, workspace, expanded] labels rendered in English (Guide, Plan) and « Collapse menu » 
+PASS EN3-work-D [EN, workspace] no console error, no horizontal overflow 
+PASS EN1-work-R [EN, workspace, collapsed] toggle aria-label and title = « Expand menu » 
+PASS EN2-work-R [EN, workspace, collapsed] no label rendered in the sidebar (only the avatar initial remains) 
+PASS EN3-work-R [EN, workspace] no console error, no horizontal overflow 
+[en] 12/12

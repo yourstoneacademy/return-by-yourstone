@@ -1,0 +1,8 @@
+PASS E-autre-perf export de l'onglet Performance (non-régression) : tableaux et textes fidèles, hors ligne sans erreur
+PASS E-autre-plusvalue export de l'onglet Plus-value (non-régression) : tableaux et textes fidèles, hors ligne sans erreur
+PASS E-autre-indicateurs export de l'onglet Indicateurs financiers (non-régression) : tableaux et textes fidèles, hors ligne sans erreur
+PASS E-autre-graphiques export de l'onglet Graphiques (non-régression) : tableaux et textes fidèles, hors ligne sans erreur
+PASS E-autre-synthese export de l'onglet Synthèse IA (non-régression) : tableaux et textes fidèles, hors ligne sans erreur
+
+RECETTE 30 : 5/5
+console non vide : aucune erreur ni avertissement

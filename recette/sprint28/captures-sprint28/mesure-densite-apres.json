@@ -1,0 +1,50 @@
+[
+ {
+  "largeur_naturelle": 1378,
+  "largeur_disponible": 1612,
+  "exemple_ligne_EBE": [
+   "EBE",
+   "—",
+   "4 788",
+   "4 860",
+   "…",
+   "6 260",
+   "6 353",
+   "↗ 1.5%"
+  ],
+  "jeu": "petits montants (loyer 600 €/mois)",
+  "tient_sans_defilement": true
+ },
+ {
+  "largeur_naturelle": 1531,
+  "largeur_disponible": 1612,
+  "exemple_ligne_EBE": [
+   "EBE",
+   "—",
+   "33 516",
+   "34 019",
+   "…",
+   "43 817",
+   "44 474",
+   "↗ 1.5%"
+  ],
+  "jeu": "montants élevés (650 k€, loyer 4 200 €/mois)",
+  "tient_sans_defilement": true
+ },
+ {
+  "largeur_naturelle": 1607,
+  "largeur_disponible": 1612,
+  "exemple_ligne_EBE": [
+   "EBE",
+   "—",
+   "95 760",
+   "97 196",
+   "…",
+   "125 191",
+   "127 069",
+   "↗ 1.5%"
+  ],
+  "jeu": "montants très élevés (2 M€, loyer 12 000 €/mois)",
+  "tient_sans_defilement": true
+ }
+]

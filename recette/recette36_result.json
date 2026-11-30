@@ -1,0 +1,217 @@
+[
+ {
+  "ok": true,
+  "name": "Section « Amortissements par composants » visible",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Ancienne saisie « Dotation annuelle (si différente du théorique) » retirée",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "4 composants avec les libellés du brief",
+  "detail": "['Gros œuvre (structure)', 'Façades / étanchéité', 'Installations Générales et Techniques', 'Agencements', 'Total']"
+ },
+ {
+  "ok": true,
+  "name": "Valeurs par défaut 40/50, 10/30, 20/20, 20/15",
+  "detail": "[('40', '50'), ('10', '30'), ('20', '20'), ('20', '15')]"
+ },
+ {
+  "ok": true,
+  "name": "Total 90 % par défaut",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Base amortissable vide par défaut",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Base 0 : toutes les dotations du tableau à 0",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Tableau : An.0 … An.20 (21 colonnes + libellé), aucune année au-delà de l'horizon",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Base 100 000 : gros œuvre 800 / an dès An.1, An.0 = 0",
+  "detail": "['Grosœuvre(structure)', '0', '800', '800']"
+ },
+ {
+  "ok": true,
+  "name": "IGT 1 000 jusqu'à An.20",
+  "detail": "['1000', '1000', '1000']"
+ },
+ {
+  "ok": true,
+  "name": "Agencements : 1 333 jusqu'à An.15 puis 0 dès An.16",
+  "detail": "['1333', '1333', '1333', '0', '0']"
+ },
+ {
+  "ok": true,
+  "name": "Total An.1 = 3 467 (800+333+1000+1333) ; An.16 = 2 133 ; An.21 absent",
+  "detail": "3467 2133"
+ },
+ {
+  "ok": true,
+  "name": "Recalcul immédiat du Total dotation/an",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Total > 100 % accepté (130 %), aucun blocage, aucun message d'erreur",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Parts non normalisées : gros œuvre 80 % → 1 600 / an",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Durée modifiée (agencements 5 ans) : s'arrête après An.5",
+  "detail": "['4000', '4000', '0']"
+ },
+ {
+  "ok": true,
+  "name": "Persistance : base_amortissable et amort_composants enregistrés",
+  "detail": "{'base_amortissable': '100000'}"
+ },
+ {
+  "ok": true,
+  "name": "Persistance : après rechargement la base 100000 est conservée",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Horizon 5 ans : tableau An.0…An.5 (6 colonnes), pas d'années artificielles",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Performance Détail : lignes « Dotation aux amortissements » (existantes, deux) présentes",
+  "detail": "[\"Produitsd'exploitation\", '↳LoyersHC', '↳Chargesencaissées', '↳Autresproduits', \"Chargesd'exploitation\", 'EBE', 'Dotationauxamortissements', \"Résultatd'exploitation(REX)\", \"↳Intérêtsd'emprunt\", '↳AssuranceADI', 'Résultatfinancier', 'RCAI(avantIS)', 'IS', 'Résultatnet', '+Dotationauxamortissements', 'CAF', 'CAFcumulée', 'Rendementbrut', 'Rendementnet(EBE)']"
+ },
+ {
+  "ok": true,
+  "name": "Performance Détail : An.1 = 3 467 (dotation par composants)",
+  "detail": "['Dotationauxamortissements', '—', '-3467', '-3467']"
+ },
+ {
+  "ok": true,
+  "name": "Performance Détail : lecture EBE → CAF cohérente (CAF An.1 renseignée)",
+  "detail": "['CAF', '-31000', '8103', '8423']"
+ },
+ {
+  "ok": true,
+  "name": "Plus-value Détail : VNR puis Dotation puis Amortissements cumulés, dans cet ordre",
+  "detail": "['vv', 'prix', 'pv-annuelle', 'pv-cumulee', 'reval', 'crd', 'capital', 'vnr', 'dotation', 'amort-cumule', 'impot', 'enp']"
+ },
+ {
+  "ok": true,
+  "name": "Plus-value Détail : 12 lignes (10 d'origine + 2)",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Dotation : An.0 = 0, An.1 = 3 467",
+  "detail": "['Dotationauxamortissements', '0', '3467', '3467']"
+ },
+ {
+  "ok": true,
+  "name": "Cumulés : An.0 = 0, An.1 = 3 467, An.2 = 6 933",
+  "detail": "['Amortissementscumulés', '0', '3467', '6933']"
+ },
+ {
+  "ok": true,
+  "name": "Libellés : « Dotation aux amortissements » et « Amortissements cumulés »",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "Plus-value Détail à 1440 px : pas de défilement",
+  "detail": "{'wrap': 1132, 'scroll': 1132}"
+ },
+ {
+  "ok": true,
+  "name": "Plus-value Synthèse inchangée : 10 lignes, aucune dotation",
+  "detail": "['vv', 'prix', 'pv-annuelle', 'pv-cumulee', 'reval', 'crd', 'capital', 'vnr', 'impot', 'enp']"
+ },
+ {
+  "ok": true,
+  "name": "Console : aucune erreur (desktop)",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "name": "VNR, PV annuelle/cumulée, CRD, impôt de revente identiques base 0 / base 100 000",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "tablette : section amortissements visible, composants éditables",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "tablette : page Hypothèses sans débordement horizontal",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "name": "tablette : Plus-value Détail — 2 nouvelles lignes visibles",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "tablette : page sans débordement horizontal (Plus-value Détail)",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "name": "tablette : aucune erreur console",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "name": "mobile : section amortissements visible, composants éditables",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "mobile : page Hypothèses sans débordement horizontal",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "name": "mobile : Plus-value Détail — 2 nouvelles lignes visibles",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "mobile : page sans débordement horizontal (Plus-value Détail)",
+  "detail": "0"
+ },
+ {
+  "ok": true,
+  "name": "mobile : aucune erreur console",
+  "detail": "[]"
+ },
+ {
+  "ok": true,
+  "name": "EN : libellé « Accumulated depreciation » dans le Détail Plus-value",
+  "detail": ""
+ },
+ {
+  "ok": true,
+  "name": "EN : aucune erreur console",
+  "detail": "[]"
+ }
+]

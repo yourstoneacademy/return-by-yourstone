@@ -1,0 +1,109 @@
+== viewport CSS 320 px ==
+  PASS [320px] Tableau de bord : aucun débordement horizontal global
+  PASS [320px] Tableau de bord : indicateur de sauvegarde dans l'écran
+  PASS [320px] Tableau de bord : bouton menu (☰) accessible et dans l'écran
+  PASS [320px] Bureau : navigation fonctionnelle, avis d'exclusion visible
+  PASS [320px] Portefeuille : carte « Calcul impossible » visible, sans débordement
+  PASS [320px] Comparaison : ouverte, bien bloqué signalé, aucun débordement global
+  PASS [320px] Étude valide, onglet Performance : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Comptabilité : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Flux de trésorerie : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Plus-value : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Indicateurs financiers : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Graphiques : aucun débordement horizontal global
+  PASS [320px] Étude valide, onglet Synthèse IA : aucun débordement horizontal global
+  PASS [320px] Étude : bouton PDF visible et dans l'écran
+  PASS [320px] Étude : badge d'alertes visible et dans l'écran
+  PASS [320px] Étude : indicateur de sauvegarde visible et dans l'écran
+  PASS [320px] Étude : le bouton PDF ouvre la fenêtre d'export (comportement inchangé)
+  PASS [320px] Étude bloquée : bandeau « Calcul impossible » visible, sans débordement
+  PASS [320px] Étude bloquée : bouton PDF désactivé visible dans l'écran
+  PASS [320px] Étude bloquée : bouton « Corriger l'IS » visible et dans l'écran
+  PASS [320px] Étude bloquée : message d'erreur du champ IS visible et dans l'écran
+  PASS [320px] Projection : aucun débordement horizontal global
+  PASS [320px] Projection : bouton « Créer le rétrospectif » visible et dans l'écran
+  PASS [320px] Projection : badge d'alertes et indicateur de sauvegarde dans l'écran
+  PASS [320px] Étude sans année saisie : aucun débordement horizontal global
+  PASS [320px] Tableau de bord sans bien : aucun débordement horizontal global
+== viewport CSS 390 px ==
+  PASS [390px] Tableau de bord : aucun débordement horizontal global
+  PASS [390px] Tableau de bord : indicateur de sauvegarde dans l'écran
+  PASS [390px] Tableau de bord : bouton menu (☰) accessible et dans l'écran
+  PASS [390px] Bureau : navigation fonctionnelle, avis d'exclusion visible
+  PASS [390px] Portefeuille : carte « Calcul impossible » visible, sans débordement
+  PASS [390px] Comparaison : ouverte, bien bloqué signalé, aucun débordement global
+  PASS [390px] Étude valide, onglet Performance : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Comptabilité : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Flux de trésorerie : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Plus-value : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Indicateurs financiers : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Graphiques : aucun débordement horizontal global
+  PASS [390px] Étude valide, onglet Synthèse IA : aucun débordement horizontal global
+  PASS [390px] Étude : bouton PDF visible et dans l'écran
+  PASS [390px] Étude : badge d'alertes visible et dans l'écran
+  PASS [390px] Étude : indicateur de sauvegarde visible et dans l'écran
+  PASS [390px] Étude : le bouton PDF ouvre la fenêtre d'export (comportement inchangé)
+  PASS [390px] Étude bloquée : bandeau « Calcul impossible » visible, sans débordement
+  PASS [390px] Étude bloquée : bouton PDF désactivé visible dans l'écran
+  PASS [390px] Étude bloquée : bouton « Corriger l'IS » visible et dans l'écran
+  PASS [390px] Étude bloquée : message d'erreur du champ IS visible et dans l'écran
+  PASS [390px] Projection : aucun débordement horizontal global
+  PASS [390px] Projection : bouton « Créer le rétrospectif » visible et dans l'écran
+  PASS [390px] Projection : badge d'alertes et indicateur de sauvegarde dans l'écran
+  PASS [390px] Étude sans année saisie : aucun débordement horizontal global
+  PASS [390px] Tableau de bord sans bien : aucun débordement horizontal global
+== viewport CSS 768 px ==
+  PASS [768px] Tableau de bord : aucun débordement horizontal global
+  PASS [768px] Tableau de bord : indicateur de sauvegarde dans l'écran
+  PASS [768px] Bureau : navigation fonctionnelle, avis d'exclusion visible
+  PASS [768px] Portefeuille : carte « Calcul impossible » visible, sans débordement
+  PASS [768px] Comparaison : ouverte, bien bloqué signalé, aucun débordement global
+  PASS [768px] Étude valide, onglet Performance : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Comptabilité : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Flux de trésorerie : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Plus-value : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Indicateurs financiers : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Graphiques : aucun débordement horizontal global
+  PASS [768px] Étude valide, onglet Synthèse IA : aucun débordement horizontal global
+  PASS [768px] Étude : bouton PDF visible et dans l'écran
+  PASS [768px] Étude : badge d'alertes visible et dans l'écran
+  PASS [768px] Étude : indicateur de sauvegarde visible et dans l'écran
+  PASS [768px] Étude : le bouton PDF ouvre la fenêtre d'export (comportement inchangé)
+  PASS [768px] Étude bloquée : bandeau « Calcul impossible » visible, sans débordement
+  PASS [768px] Étude bloquée : bouton PDF désactivé visible dans l'écran
+  PASS [768px] Étude bloquée : bouton « Corriger l'IS » visible et dans l'écran
+  PASS [768px] Étude bloquée : message d'erreur du champ IS visible et dans l'écran
+  PASS [768px] Projection : aucun débordement horizontal global
+  PASS [768px] Projection : bouton « Créer le rétrospectif » visible et dans l'écran
+  PASS [768px] Projection : badge d'alertes et indicateur de sauvegarde dans l'écran
+  PASS [768px] Étude sans année saisie : aucun débordement horizontal global
+  PASS [768px] Tableau de bord sans bien : aucun débordement horizontal global
+== viewport CSS 1365 px ==
+  PASS [1365px] Tableau de bord : aucun débordement horizontal global
+  PASS [1365px] Tableau de bord : indicateur de sauvegarde dans l'écran
+  PASS [1365px] Bureau : navigation fonctionnelle, avis d'exclusion visible
+  PASS [1365px] Portefeuille : carte « Calcul impossible » visible, sans débordement
+  PASS [1365px] Comparaison : ouverte, bien bloqué signalé, aucun débordement global
+  PASS [1365px] Étude valide, onglet Performance : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Comptabilité : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Flux de trésorerie : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Plus-value : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Indicateurs financiers : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Graphiques : aucun débordement horizontal global
+  PASS [1365px] Étude valide, onglet Synthèse IA : aucun débordement horizontal global
+  PASS [1365px] Étude : bouton PDF visible et dans l'écran
+  PASS [1365px] Étude : badge d'alertes visible et dans l'écran
+  PASS [1365px] Étude : indicateur de sauvegarde visible et dans l'écran
+  PASS [1365px] Étude : le bouton PDF ouvre la fenêtre d'export (comportement inchangé)
+  PASS [1365px] Étude bloquée : bandeau « Calcul impossible » visible, sans débordement
+  PASS [1365px] Étude bloquée : bouton PDF désactivé visible dans l'écran
+  PASS [1365px] Étude bloquée : bouton « Corriger l'IS » visible et dans l'écran
+  PASS [1365px] Étude bloquée : message d'erreur du champ IS visible et dans l'écran
+  PASS [1365px] Projection : aucun débordement horizontal global
+  PASS [1365px] Projection : bouton « Créer le rétrospectif » visible et dans l'écran
+  PASS [1365px] Projection : badge d'alertes et indicateur de sauvegarde dans l'écran
+  PASS [1365px] Étude sans année saisie : aucun débordement horizontal global
+  PASS [1365px] Tableau de bord sans bien : aucun débordement horizontal global
+
+RÉSULTAT : 102/102 contrôles réussis
+Erreurs console hors avertissement React préexistant : aucune (avertissement préexistant observé 4 fois)

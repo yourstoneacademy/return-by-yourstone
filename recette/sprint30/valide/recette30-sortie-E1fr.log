@@ -1,0 +1,14 @@
+PASS E-fr-1 [fr] export Synthèse An.7 : fichier hors ligne, 0 requête, 0 erreur, lang, 1 bouton (impression), aucun contrôle, 0 script externe
+PASS E-fr-2 [fr] export : titre « Flux de trésorerie », sous-titre = vue « Synthèse »
+PASS E-fr-3 [fr] export : l'année analysée choisie (2030 — An.7) est restituée en texte, pas en liste déroulante
+PASS E-fr-4 [fr] export : les 4 KPI = KPI de l'écran (mêmes valeurs, An.7)
+PASS E-fr-5 [fr] export : graphiques c6 + c7 (20 barres, 2 lignes de référence), barre de l'année analysée = An.7
+PASS E-fr-6 [fr] export : tous les textes de l'écran présents dans le document
+PASS E-fr-7 [fr] après l'export : année et vue affichées à l'écran inchangées
+PASS E-fr-8 [fr] PDF A4 paysage (3 p.) : contenu présent, bouton d'impression absent
+PASS E-fr-9 [fr] export Détail : sous-titre = vue « Détail comptable » ; 3 tableaux identiques à l'écran (22 colonnes regroupées 3 × 8/7/7) ; aucun contrôle
+PASS E-fr-10 [fr] export Détail : textes de l'écran présents ; An.0 à An.20 dans le PDF ; en-tête de tableau répété (6 p.)
+PASS E-fr-11 [fr] export Détail : après l'export, la vue Détail reste active à l'écran
+
+RECETTE 30 : 11/11
+console non vide : aucune erreur ni avertissement

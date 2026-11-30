@@ -1,0 +1,20 @@
+PASS V1 Synthèse affichée par défaut ; contrôle segmenté (role=group + libellé) avec deux boutons
+PASS V2 clic « Détail comptable » : trois tableaux, plus de Synthèse ; aria-pressed mis à jour
+PASS V3 aller-retour Synthèse / Détail : mêmes valeurs dans les trois tableaux (aucun recalcul, aucun changement métier)
+PASS V4 changer de vue ou d'année n'écrit rien dans le stockage local ; aucun appel IA
+PASS V5 après changement d'année et de vue : stockage local inchangé
+PASS V6 l'état est local : après un changement d'onglet puis retour, retour à Synthèse / An.1 (aucune persistance)
+PASS V7 bouton « Voir le détail comptable » de la Synthèse ouvre le Détail
+PASS Y1 sélecteur d'année : 20 options = années d'exploitation, An.0 absente, libellés « année civile — An.k », An.1 par défaut
+PASS Y2 sélecteur : étiquette liée (label for), indication, hauteur ≥ 40 px
+PASS Y3 le Détail comptable comporte An.0 + 20 années d'exploitation
+PASS Y4 pour CHAQUE année (1…20) : CAF, FTDi, Cash Flow mensuel et DSCR des 4 KPI = valeurs du Détail comptable de la même année
+PASS Y5 pour chaque année : la période de chaque carte indique « Année <civile> (An.k) »
+PASS Y6 sparklines : nombre de points = valeurs d'An.1 à l'année choisie (jamais d'année postérieure, An.0 exclue) — 20 années × 4 KPI
+PASS Y7 An.1 : aucune sparkline (un seul point), pas d'année future
+PASS Y8 DSCR annuel : libellé « DSCR annuel », aide « jamais cumulée », valeur = DSCR de l'année (varie d'une année à l'autre, ≠ moyenne)
+PASS Y9 DSCR de l'An.20 ≠ DSCR de l'An.1 (annuel, non cumulé) et = tableau
+PASS Y10 KPI : valeur principale, libellé, période, sous-libellé et aide présents sur les 4 cartes
+
+RECETTE 30 : 17/17
+console non vide : aucune erreur ni avertissement

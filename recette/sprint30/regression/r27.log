@@ -1,0 +1,58 @@
+PASS S1 Synthèse affichée par défaut ; contrôle segmenté « Synthèse / Détail comptable » (aria-pressed), tableaux absents 
+PASS S2 Contexte : badge « Projection », mention « Données projetées — non issues d'une comptabilité réelle », 12 années d'exploitation, période 2026–2037 (An.0 non compté) 
+PASS S3 Quatre KPI présents : EBE, Résultat net, CAF, CAF cumulée 
+FAIL S4 KPI EBE / Résultat net / CAF = valeurs du moteur de la dernière année d'exploitation, année civile et An. indiquées 
+FAIL S5 Variation absolue vs année précédente affichée avec l'année comparée (EBE, Résultat net, CAF) 
+FAIL S6 CAF cumulée = cafCumul du dernier résultat ; période « de An.0 (…) → An.12 (…) » ; aucune variation annuelle sur cette carte 
+PASS S7 Pédagogie : définitions courtes des quatre indicateurs (dont CAF cumulée Projection : An.0 = − apport) 
+FAIL S8 Sparkline de la carte CAF cumulée : 13 points = cafCumul du moteur de An.0 à An.12 (An.0 inclus, aucun recalcul) 
+PASS S9 Graphique « Évolution des indicateurs clés » : ChartLine, role=img + aria-label (alternative textuelle), 3 séries (EBE, Résultat net, CAF) 
+PASS S10 Axe : années civiles 2026 à 2037 ; An.0 exclu de la courbe 
+PASS S11 Lien « Voir le détail comptable → » vers la vue détail 
+PASS D1 Détail comptable : « Compte de résultat simplifié » et « Variations annuelles » présents ; synthèse masquée 
+PASS D2 Sparkline de la ligne « CAF cumulée » du tableau : 13 points = cafCumul du moteur (An.0 inclus) — AVANT : 12 points (somme reconstruite sur les années d'exploitation) 
+FAIL D3 Retour Synthèse : mêmes valeurs, aucune donnée perdue 
+PASS Y1 Une seule année d'exploitation : KPI affichés, aucune variation ni courbe ; message « Une deuxième année d'exploitation est nécessaire… » (pas l'état vide) 
+PASS Y1b Une seule année : sparkline CAF cumulée = 2 points (An.0 et An.1) ; pas de sparkline EBE/RN/CAF trompeuse 
+FAIL Y2 Deux années d'exploitation : variations (3) et courbe présentes 
+PASS R1 Rétrospectif : badge « Rétrospectif », « Données comptables saisies — non certifiées ni auditées », 3 années, période 2026–2028 ; aucune mention « projetées » 
+FAIL R2 Rétrospectif : KPI = valeurs du moteur ; CAF cumulée = cafCumul du dernier résultat ; aide mentionnant la convention du Rétrospectif 
+FAIL R3 Rétrospectif : sparkline CAF cumulée = valeurs fournies par le moteur (An.1 à An.3, rien d'inventé) 
+PASS R4 Rétrospectif, Détail comptable : tableaux présents 
+FAIL L1 EN : « Summary » / « Accounting detail », badge « Projection », period, « Key indicators trend », help texts, alt text in English 
+PASS L2 EN : vue Accounting detail avec tableaux 
+PASS K1 Clavier : Tab atteint le bouton « Détail comptable » ; focus visible (anneau non nul) 
+PASS K2 Entrée active « Détail comptable » (aria-pressed=true), le focus reste sur le contrôle 
+PASS K3 Espace active « Synthèse » (aria-pressed=true) 
+PASS K4 Pas d'élément interactif imbriqué dans le contrôle ; groupe étiqueté ; graphique avec titre et alternative textuelle 
+PASS V1-1920 1920×1080 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-1920 1920×1080 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V1-1365 1365×900 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-1365 1365×900 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V4-1365 1365 px : sidebar rétractable toujours fonctionnelle (220 → 60 px) 
+PASS V1-1024 1024×768 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-1024 1024×768 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V4-1024 1024 px : sidebar rétractable toujours fonctionnelle (220 → 60 px) 
+PASS V1-800 800×900 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-800 800×900 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V1-768 768×900 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-768 768×900 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V1-390 390×844 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-390 390×844 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS V3-390 390 px : tiroir mobile inchangé (260 px), pas de bouton de rétraction 
+PASS V1-320 320×700 : aucun débordement horizontal de la page, 4 cartes KPI dans la fenêtre, contrôle utilisable (≥ 40 px), graphique non écrasé 
+PASS V2-320 320×700 : Détail comptable sans débordement de page (tableaux défilants en interne) 
+PASS M1-std-D [no-preference, déployée] media query émulée ; dimensions 220 px ; transition 0.18s ease conservée 
+PASS M2-std-D [no-preference] la bascule reste ANIMÉE (largeur intermédiaire 63 px juste après le clic) puis atteint 60 px 
+PASS M1-std-R [no-preference, rétractée] media query émulée ; dimensions 60 px ; transition 0.18s ease conservée 
+PASS M2-std-R [no-preference] la bascule reste ANIMÉE (largeur intermédiaire 206 px juste après le clic) puis atteint 220 px 
+PASS M1-red-D [reduce, déployée] media query émulée ; dimensions 220 px ; transition neutralisée 
+PASS M2-red-D [reduce] la bascule est IMMÉDIATE (60 px dès le clic, aucune étape intermédiaire) et fonctionnelle 
+PASS M1-red-R [reduce, rétractée] media query émulée ; dimensions 60 px ; transition neutralisée 
+PASS M2-red-R [reduce] la bascule est IMMÉDIATE (220 px dès le clic, aucune étape intermédiaire) et fonctionnelle 
+PASS M3 [reduce, mobile 390] tiroir mobile inchangé : 260 px, libellés visibles malgré la préférence « rétractée » 
+PASS T1 Hypothèses Simulation : phrase corrigée (revalorisation des charges indépendante de celle des loyers) ; ancienne phrase absente 
+PASS G1 Onglet Graphiques : texte enregistré pour comparaison avant/après (contenu inchangé) 
+console erreurs: 0 avertissements: 0
+[apres] 46/55
+exit 0
